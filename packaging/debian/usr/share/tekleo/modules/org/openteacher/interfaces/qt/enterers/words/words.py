@@ -100,19 +100,32 @@ def installQtClasses():
 					split = self.splitAnswer
 			SpellingHighlighter(check, split, document)
 
-			#get elided text
-			text = option.widget.fontMetrics().elidedText(option.text, option.textElideMode, int(option.rect.width() - document.documentMargin()))
-			#set elided text
+			# Give the document the cell width so Qt can align each
+			# paragraph to its natural leading edge, including RTL text.
+			textOption = document.defaultTextOption()
+			textOption.setTextDirection(QtCore.Qt.LayoutDirectionAuto)
+			textOption.setAlignment(QtCore.Qt.AlignLeading)
+			textOption.setWrapMode(QtGui.QTextOption.NoWrap)
+			document.setDefaultTextOption(textOption)
+			document.setDefaultFont(option.font)
+			width = max(1, option.rect.width())
+			text = option.widget.fontMetrics().elidedText(
+				option.text, option.textElideMode,
+				max(0, int(width - 2 * document.documentMargin()))
+			)
 			document.setHtml(text)
+			document.setTextWidth(width)
 
 			#calculate place to start rendering
 			yPos = option.rect.center().y() - option.widget.fontMetrics().height() / 2 - document.documentMargin()
 			startPoint = QtCore.QPoint(int(option.rect.x()), int(yPos))
 
 			#move to place to start rendering, render, and move back.
+			painter.save()
+			painter.setClipRect(option.rect, QtCore.Qt.IntersectClip)
 			painter.translate(startPoint)
 			document.drawContents(painter)
-			painter.translate(-startPoint)
+			painter.restore()
 
 		def createEditor(self, parent, option, index):
 			self.currentEditor = super(WordsTableItemDelegate, self).createEditor(
@@ -546,7 +559,10 @@ def installQtClasses():
 			self._titleLabel = QtWidgets.QLabel()
 			self._titleTextBox = QtWidgets.QLineEdit(self)
 			self._instructionsLabel = QtWidgets.QLabel()
-			self._instructionsTextBox = QtWidgets.QPlainTextEdit(self)
+			# QTextEdit uses the paragraph's natural direction for alignment;
+			# QPlainTextEdit anchors RTL paragraphs to the physical left.
+			self._instructionsTextBox = QtWidgets.QTextEdit(self)
+			self._instructionsTextBox.setAcceptRichText(False)
 			self._instructionsTextBox.setTabChangesFocus(True)
 			self._instructionsTextBox.setMinimumHeight(56)
 			self._instructionsTextBox.setMaximumHeight(76)

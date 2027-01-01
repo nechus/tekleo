@@ -52,13 +52,13 @@ class MetadataModule(object):
 				self._mm.resourcePath("translations")
 			)
 		# Brand, version, copyright years and link targets are not UI text.
-		version = "0.9"
+		version = "0.9.1"
 		self.metadata = {
 			"name": "Tekleo",
 			"version": version,
 			"authors": _("OpenTeacher authors"),
 			"copyrightYears": "2008-2014, 2017",
-			"website": "http://openteacher.org/",
+			"website": "https://sourceforge.net/projects/tekleo/",
 			"email": "openteachermaintainers@lists.launchpad.net",
 			"documentationUrl": "https://github.com/nechus/tekleo/blob/main/docs/README.md",
 			"newsFeedUrl": "http://feeds.launchpad.net/openteacher/announcements.atom",

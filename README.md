@@ -26,12 +26,12 @@ Tekleo can be used for languages, science, mathematics, geography and other subj
 
 ## Getting started
 
-Tekleo 0.9 is developed for Linux, with Debian-based systems such as MX Linux as the initial target. A Windows port is not available yet.
+Tekleo 0.9.1 is developed for Linux, with Debian-based systems such as MX Linux as the initial target. A Windows port is not available yet.
 
-Once the first release is published, download the Debian package from [Releases](https://github.com/nechus/tekleo/releases). Open a terminal in the directory containing the downloaded package and run:
+Download the Debian package from [Releases](https://github.com/nechus/tekleo/releases). Open a terminal in the directory containing the downloaded package and run:
 
 ```bash
-sudo apt install ./tekleo_0.9_all.deb
+sudo apt install ./tekleo_0.9.1_all.deb
 ```
 
 Use the exact filename of the package you downloaded if it differs. Start Tekleo from your applications menu or by running:
@@ -58,7 +58,7 @@ From the repository root on a Debian-based system:
 
 ```bash
 mkdir -p release
-dpkg-deb --root-owner-group --build packaging/debian release/tekleo_0.9_all.deb
+dpkg-deb --root-owner-group --build packaging/debian release/tekleo_0.9.1_all.deb
 ```
 
 The generated package is a build artifact, not part of the source tree. Install it only after reviewing and testing the build.
@@ -69,7 +69,7 @@ Feedback from teachers, learners, translators and developers is welcome. Please 
 
 ## Credits and licence
 
-Tekleo 0.9 is a continuation and adaptation of **OpenTeacher 3.3**, developed by Nelson Álvarez Sáez (Chile, 2026).
+Tekleo 0.9.1 is a continuation and adaptation of **OpenTeacher 3.3**, developed by Nelson Álvarez Sáez (Chile, 2026).
 
 Thanks to Marten de Vries, Milan Boers, Cas Widdershoven, Roel Huybrechts and all OpenTeacher contributors, translators, artists and community members. The original contributors' credits remain in the source.
 

@@ -46,12 +46,16 @@ def installQtClasses():
 			self._titleTextBox = QtWidgets.QLineEdit(self)
 			self._titleLabel.setBuddy(self._titleTextBox)
 			self._instructionsLabel = QtWidgets.QLabel()
-			self._instructionsTextBox = QtWidgets.QPlainTextEdit(self)
+			# QTextEdit uses the paragraph's natural direction for alignment;
+			# QPlainTextEdit anchors RTL paragraphs to the physical left.
+			self._instructionsTextBox = QtWidgets.QTextEdit(self)
+			self._instructionsTextBox.setAcceptRichText(False)
 			self._instructionsLabel.setBuddy(self._instructionsTextBox)
 			self._instructionsTextBox.setTabChangesFocus(True)
 			self._instructionsTextBox.setMinimumHeight(56)
 			self._instructionsTextBox.setMaximumHeight(76)
 			self._textEdit = QtWidgets.QTextEdit()
+			self._textEdit.setAcceptRichText(False)
 
 			self._charsKeyboard = charsKeyboard
 			splitter = QtWidgets.QSplitter()
