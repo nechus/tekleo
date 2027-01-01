@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups and temporary files
+*.bak
+*.bak_*
+*.orig
+*~
+*.swp
+
+# Build artifacts
+*.deb
+dist/
+build/
+
+/release/

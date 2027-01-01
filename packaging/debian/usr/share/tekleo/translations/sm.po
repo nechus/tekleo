@@ -1,0 +1,859 @@
+# Tekleo — catálogo central de la interfaz.
+# Las referencias proceden del código fuente actual.
+msgid ""
+msgstr "Project-Id-Version: Tekleo 0.9\nLanguage: sm\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:549
+msgid "&About"
+msgstr "&E uiga iā Tekleo"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:548
+msgid "&Documentation"
+msgstr "&Tusi fesoasoani"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:540
+msgid "&Edit"
+msgstr "&Faʻasaʻo"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:525
+msgid "&File"
+msgstr "&Faila"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:547
+msgid "&Help"
+msgstr "&Fesoasoani"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:526
+msgid "&New"
+msgstr "&Fou"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:527
+msgid "&Open"
+msgstr "&Tatala"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:537
+msgid "&Print"
+msgstr "&Lolomi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:538
+msgid "&Quit"
+msgstr "&Tapuni Tekleo"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:541
+msgid "&Reverse list"
+msgstr "&Feliuaʻi le lisi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:535
+msgid "&Save"
+msgstr "&Teu"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:542
+msgid "&Settings"
+msgstr "&Faʻatulagaga"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:544
+msgid "&View"
+msgstr "&Vaʻai"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:888
+msgid "(Empty)"
+msgstr "(Gaogao)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:154
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:159
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:163
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:188
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:201
+#: modules/org/openteacher/logic/testTypes/words/words.py:153
+msgid "-"
+msgstr "-"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:207
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:208
+msgid "About"
+msgstr "E uiga iā Tekleo"
+
+#: modules/org/openteacher/logic/listModifiers/sort/sort.py:73
+msgid "Alphabetical order"
+msgstr "Faʻasologa o le alafapeta"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:117
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:139
+msgid "Answer"
+msgstr "Tali"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:72
+msgid "Answering"
+msgstr "O loʻo tali"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Answers"
+msgstr "Tali"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:84
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:85
+msgid "Artwork"
+msgstr "Galuega taulima"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:135
+msgid "Average score:"
+msgstr "Togi averesi:"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:275
+msgid "Back"
+msgstr "Toe foʻi"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:255
+msgid "Before you start, choose your preferences for this study session"
+msgstr "A o leʻi amata, filifili faʻatulagaga e te manaʻo ai mo lenei taimi o le suʻesuʻega"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:92
+msgid "Bug hunter"
+msgstr "Tagata suʻe mea sesē o le polokalame"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:904
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:63
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:93
+msgid "Can't open anymore"
+msgstr "Ua lē toe mafai ona tatala"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:82
+msgid "Can't show the result"
+msgstr "E lē mafai ona faʻaali le iʻuga"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:465
+msgid "Change lesson settings"
+msgstr "Suia faʻatulagaga o le lesona"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:89
+msgid "Chat channel spammer"
+msgstr "Tagata e lafo soʻo feʻau lē manaʻomia i le potu talatalanoa"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:130
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:130
+msgid "Check!"
+msgstr "Siaki!"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:102
+msgid "Choose file to open"
+msgstr "Filifili faila e tatala"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:47
+msgid "Save file"
+msgstr "Teu le faila"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:75
+msgid "Click the button to start"
+msgstr "Oomi le faʻamau e amata ai"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:251
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:252
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:254
+msgid "Click the button to start the lesson!"
+msgstr "Oomi le faʻamau e amata ai le lesona!"
+
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:56
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:67
+msgid "Close"
+msgstr "Tapuni"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:998
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:90
+msgid "Close tab"
+msgstr "Tapuni le laupepa"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Clue (optional)"
+msgstr "Faʻailo (pe a manaʻo ai)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:54
+msgid "Completed"
+msgstr "Ua māeʻa"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:202
+msgid "Completed: %s"
+msgstr "Ua māeʻa: %s"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:99
+msgid "Converting to .tklo"
+msgstr "O loʻo liua i le .tklo"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:72
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:73
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:74
+msgid "Core developer"
+msgstr "Tagata atiaʻe autū"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:120
+msgid "Correct"
+msgstr "Saʻo"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:116
+msgid "Correct answer: <b>{answers}</b>"
+msgstr "Tali saʻo: <b>{answers}</b>"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:114
+msgid "Correct answer: <b>{answers}</b> [{diff}]"
+msgstr "Tali saʻo: <b>{answers}</b> [{diff}]"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:131
+msgid "Correct anyway"
+msgstr "Faʻailoga pea e saʻo"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:145
+msgid "Corrected: %s"
+msgstr "Ua faʻasaʻo: %s"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:215
+msgid "Couldn't open the file, because the file type is unknown or it can't be shown."
+msgstr "Sa lē mafai ona tatala le faila ona e lē iloa lona ituaiga pe lē mafai ona faʻaali."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:217
+msgid "Couldn't open the file, is it still there and do we have the right to open it?"
+msgstr "Sa lē mafai ona tatala le faila. O iai pea? E iai la tatou faʻatagaga e tatala ai?"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:219
+msgid "Couldn't open the file, it seems to be corrupted."
+msgstr "Sa lē mafai ona tatala le faila. E foliga mai ua faʻaleagaina."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:280
+msgid "Couldn't save the file, is there enough free disk space and do we have the right to write to the specified location?"
+msgstr "Sa lē mafai ona teu le faila. E lava le avanoa i le tisiki? E iai la tatou faʻatagaga e tusi ai i le nofoaga filifilia?"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:258
+msgid "Create lesson"
+msgstr "Fai se lesona"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:170
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:529
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:67
+msgid "Create lesson by entering plain text"
+msgstr "Fai se lesona i tusitusiga faigofie"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:559
+msgid "Create new lesson"
+msgstr "Fai se lesona fou"
+
+#: modules/org/openteacher/data/chars/cyrillic/cyrillic.py:75
+msgid "Cyrillic alphabet"
+msgstr "Alafapeta Siriliki"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:52
+msgid "Date"
+msgstr "Aso"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:81
+msgid "Debian/Ubuntu packager"
+msgstr "Tagata tapena afifi Debian/Ubuntu"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:999
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:91
+msgid "Do you want to close the \"Lesson history\" tab?"
+msgstr "E te manaʻo e tapuni le laupepa “Talaʻaga o lesona”?"
+
+#: modules/org/openteacher/logic/lessonTypes/allOnce/allOnce.py:139
+msgid "Each item once"
+msgstr "E taʻi tasi fesili"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Empty question or answer"
+msgstr "E leai se fesili po o se tali"
+
+#: modules/org/openteacher/data/chars/ipa/ipa.py:47
+msgid "English Phonetics"
+msgstr "Leo o le gagana Peretania"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:66
+msgid "Enter the plain text in the text area. Put each question on a new line and separate it from its answer with an equals sign ( = ) or a tab."
+msgstr "Tusi tusitusiga faigofie i le avanoa e tusia ai. Tusi fesili taʻitasi i se laina fou ma tuu le faʻailoga tutusa ( = ) po o le tab i le vā o le fesili ma le tali."
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:254
+msgid "Fade duration when wrong (milliseconds)"
+msgstr "Umi a o leʻi mou atu le faʻailoga o le sesē (milisekone)"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:232
+msgid "File opened successfully."
+msgstr "Ua manuia le tatalaina o le faila."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:285
+msgid "File saved successfully."
+msgstr "Ua manuia le teuina o le faila."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:116
+msgid "Full license text"
+msgstr "Tusitusiga atoa o le laisene"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:545
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:563
+msgid "Fullscreen"
+msgstr "Lau atoa"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:51
+msgctxt "org/openteacher/logic/noteCalculatorChooser"
+msgid "General"
+msgstr "Lautele"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:118
+msgid "Given answer"
+msgstr "Tali na tuuina mai"
+
+#: modules/org/openteacher/data/chars/greek/greek.py:74
+msgid "Greek alphabet"
+msgstr "Alafapeta Eleni"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:209
+msgid "hanged man"
+msgstr "tagata ua tautau"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:345
+msgid "Hangman"
+msgstr "Matemate le upu (tautau)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:132
+msgid "Highest score:"
+msgstr "Togi aupito maualuga:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:90
+msgid "Hint:"
+msgstr "Faʻailo:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:71
+msgid "I was right"
+msgstr "Sa saʻo laʻu tali"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:72
+msgid "I was wrong"
+msgstr "Sa sesē laʻu tali"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Information after answering (optional)"
+msgstr "Faʻamatalaga pe a uma ona tali (pe a manaʻo ai)"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:62
+#: modules/org/openteacher/logic/savers/txt/txt.py:57
+msgid "Input and output"
+msgstr "Mea e ulufale ma mea e alu atu"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:623
+msgid "Instructions:"
+msgstr "Faʻatonuga:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:929
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:951
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:564
+msgid "Interface language"
+msgstr "Gagana o le polokalame"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:905
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:64
+msgid "It's not possible anymore to open this kind of list."
+msgstr "Ua lē toe mafai ona tatala lenei ituaiga lisi."
+
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:94
+msgid "It's not possible anymore to open this list."
+msgstr "Ua lē toe mafai ona tatala lenei lisi."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:93
+msgid "Legacy .otwd file"
+msgstr "Faila tuai .otwd"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:39
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:86
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:255
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:256
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:195
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:196
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:941
+msgid "Lesson"
+msgstr "Lesona"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1088
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:376
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:531
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:88
+msgid "Lesson history"
+msgstr "Talaʻaga o lesona"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:934
+msgid "Lesson type"
+msgstr "Ituaiga o lesona"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:93
+msgid "Lesson: %s"
+msgstr "Lesona: %s"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:92
+msgid "Lessons"
+msgstr "Lesona"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:209
+msgid "License"
+msgstr "Laisene"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:935
+msgid "List entry order"
+msgstr "Faʻasologa o mea i le lisi"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:138
+msgid "Lowest score:"
+msgstr "Togi aupito maualalo:"
+
+#: modules/org/openteacher/data/chars/math/math.py:49
+msgid "Math"
+msgstr "Matematika"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Menu"
+msgstr "Lisi o filifiliga"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:56
+msgid "Minimum space between question and answer"
+msgstr "Avanoa aupito itiiti i le vā o le fesili ma le tali"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:80
+msgid "Missing equals sign or tab"
+msgstr "O misi le faʻailoga tutusa po o le tab"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:138
+msgid "Mistakes:  "
+msgstr "Mea sesē:  "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:468
+msgid "Next"
+msgstr "Sosoo"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "no"
+msgstr "leai"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "Not enough items"
+msgstr "E lē lava mea i le lisi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:528
+msgid "Open &into current list"
+msgstr "Tatala &i totonu o le lisi o iai nei"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:560
+msgid "Open file"
+msgstr "Tatala faila"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:792
+msgid "Open from file"
+msgstr "Tatala mai le faila"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:52
+msgid "Open Teaching Words"
+msgstr "Open Teaching Words"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:626
+msgid "Open the Study tab"
+msgstr "Tatala le laupepa «Suʻesuʻe»"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:272
+msgid "Opened file into the current list successfully."
+msgstr "Ua manuia le tatalaina o le faila i le lisi o iai nei."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:55
+msgid "OpenTeacher 3.x files"
+msgstr "Faila OpenTeacher 3.x"
+
+#: modules/org/openteacher/data/metadata/metadata.py:59
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:210
+msgid "OpenTeacher authors"
+msgstr "Tagata na faia OpenTeacher"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:77
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:78
+msgid "Patches contributor"
+msgstr "Tagata foaʻi suiga i le polokalame"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:61
+msgid "Pause"
+msgstr "Mālōlō"
+
+#: modules/org/openteacher/logic/noteCalculators/percents/percents.py:81
+msgid "Percents"
+msgstr "Pasene"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:53
+msgid "Plain text (.txt)"
+msgstr "Tusitusiga faigofie (.txt)"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Please enter at least one question and one answer for every entry."
+msgstr "Faʻamolemole tuu a itiiti mai e tasi le fesili ma le tali e tasi i mea taʻitasi."
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:81
+msgid "Please make sure every line contains an '='-sign or tab between the questions and answers."
+msgstr "Faʻamautinoa o loʻo iai le faʻailoga '=' po o le tab i laina taʻitasi i le vā o fesili ma tali."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:141
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:171
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:562
+msgid "Preferences"
+msgstr "Faʻatulagaga e te manaʻo ai"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:47
+msgid "Project website"
+msgstr "Upega tafaʻilagi o le poloketi"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:116
+msgid "Question"
+msgstr "Fesili"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:466
+msgid "Question:"
+msgstr "Fesili:"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Questions"
+msgstr "Fesili"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:568
+msgid "Quit"
+msgstr "Tapuni Tekleo"
+
+#: modules/org/openteacher/logic/listModifiers/random_/random_.py:69
+msgid "Random"
+msgstr "Faʻasologa fefiloi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:530
+msgid "Recently opened"
+msgstr "Faila na tatala talu ai nei"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:625
+msgid "Remove selected row(s)"
+msgstr "Aveese laina ua filifilia"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:190
+msgid "Repeat"
+msgstr "Toe fai"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:194
+msgid "Repeat mode fade duration (milliseconds)"
+msgstr "Umi a o leʻi mou atu le faʻailoga i le faiga toe fai (milisekone)"
+
+#: modules/org/openteacher/logic/execute/execute.py:168
+msgid "Restart Tekleo for this setting to take effect."
+msgstr "Toe amata Tekleo ina ia aogā lenei faʻatulagaga."
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:179
+msgid "Results"
+msgstr "Iʻuga"
+
+#: modules/org/openteacher/logic/listModifiers/reverse/reverse.py:72
+msgid "Reverse"
+msgstr "Faʻasologa feliuaʻi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:561
+msgid "Save"
+msgstr "Teu"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:536
+msgid "Save &As"
+msgstr "Teu &e avea ma"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:61
+msgid "Save .tklo files with standard formatting"
+msgstr "Teu faila .tklo i le fausaga masani"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:37
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:63
+msgid "Saving .tklo"
+msgstr "O loʻo teu .tklo"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:38
+#: modules/org/openteacher/logic/savers/txt/txt.py:58
+msgid "Saving .txt"
+msgstr "O loʻo teu .txt"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:53
+msgid "Score"
+msgstr "Togi"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:50
+msgid "Score format"
+msgstr "Fausaga o togi"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:193
+msgid "Score:"
+msgstr "Togi:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:166
+msgid "Scrambled"
+msgstr "Mataʻitusi fefiloi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:316
+msgid "Select the interface language"
+msgstr "Filifili le gagana o le polokalame"
+
+#: modules/org/openteacher/logic/itemModifiers/foreignKnown/foreignKnown.py:66
+msgid "Show me the answers instead"
+msgstr "Faʻaali mai tali ae lē o fesili"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:132
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:50
+msgid "Skip"
+msgstr "Faʻaseʻe"
+
+#: modules/org/openteacher/logic/lessonTypes/smart/smart.py:164
+msgid "Smart"
+msgstr "Atamai"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:76
+msgid "Start!"
+msgstr "Amata!"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1068
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:87
+msgid "Study"
+msgstr "Suʻesuʻe"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:317
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:318
+#: modules/org/openteacher/interfaces/qt/settingsWidget/language/language.py:31
+msgid "System default"
+msgstr "Faʻatulagaga masani a le faiga"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:52
+msgid "Tekleo file (.tklo)"
+msgstr "Faila Tekleo (.tklo)"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:54
+msgid "Tekleo files"
+msgstr "Faila Tekleo"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:83
+msgid "The resulting list cannot be displayed."
+msgstr "E lē mafai ona faʻaali le lisi na maua."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:250
+msgid "The selected file is not compatible with the current lesson."
+msgstr "E lē fetaui le faila ua filifilia ma le lesona o iai nei."
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:202
+msgid "Think"
+msgstr "Mafaufau"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:48
+msgid "Think about the answer, and press the 'View answer' button when you're done."
+msgstr "Mafaufau i le tali, ona oomi lea o le faʻamau 'Vaʻai le tali' pe a e sauni."
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:68
+msgid "Thinking"
+msgstr "O loʻo mafaufau"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:94
+msgid "This file was created with OpenTeacher. It may have compatibility issues with Tekleo and any changes will be saved in .tklo format."
+msgstr "Na faia lenei faila i OpenTeacher. Atonu e iai ni mea e lē fetaui ma Tekleo, ma o suiga uma o le a teu i le fausaga .tklo."
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:100
+msgid "This lesson came from a legacy .otwd file and will be saved as .tklo (the original .otwd file will not be overwritten)."
+msgstr "Na maua lenei lesona mai le faila tuai .otwd ma o le a teu e avea ma .tklo (e lē toe tusia i luga o le faila .otwd muamua)."
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:104
+msgid "This will close the lesson. Any unsaved items or results will be lost. Are you sure?"
+msgstr "O le a tapunia le lesona. O mea po o iʻuga e leʻi teuina o le a leiloa. Ua e mautinoa?"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1002
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:95
+msgid "This will end your study session. Any unsaved items or results will be lost. Do you want to close this tab?"
+msgstr "O le a faʻamuta lenei taimi o le suʻesuʻega. O mea po o iʻuga e leʻi teuina o le a leiloa. E te manaʻo e tapuni lenei laupepa?"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:622
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:208
+#: modules/org/openteacher/logic/testTypes/words/words.py:110
+msgid "Title:"
+msgstr "Ulutala:"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:551
+msgid "Toolbar"
+msgstr "Pa o meafaigaluega"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:86
+msgid "Topography maps"
+msgstr "Faʻafanua o foliga o le laueleele"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:216
+msgid "Total thinking time: %s minutes"
+msgstr "Aofaʻi o le taimi na mafaufau ai: %s minute"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:207
+msgid "Total thinking time: %s second"
+msgid_plural "Total thinking time: %s seconds"
+msgstr[0] "Aofaʻi o le taimi na mafaufau ai: %s sekone"
+msgstr[1] "Aofaʻi o le taimi na mafaufau ai: %s sekone"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:100
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:101
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:102
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:103
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:104
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:105
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:106
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:107
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:108
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:109
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:110
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:111
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:112
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:113
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:114
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:115
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:116
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:117
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:118
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:119
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:120
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:121
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:122
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:123
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:124
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:125
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:126
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:127
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:128
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:129
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:130
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:131
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:132
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:133
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:134
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:135
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:136
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:137
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:138
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:139
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:140
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:141
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:142
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:143
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:144
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:145
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:146
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:147
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:148
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:149
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:150
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:151
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:152
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:153
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:154
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:155
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:156
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:157
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:158
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:159
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:160
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:161
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:162
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:163
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:164
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:165
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:166
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:167
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:168
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:169
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:170
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:171
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:172
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:173
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:174
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:175
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:176
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:177
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:178
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:179
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:180
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:181
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:182
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:183
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:184
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:185
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:186
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:187
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:188
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:189
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:190
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:191
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:192
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:97
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:98
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:99
+msgid "Translator (%s)"
+msgstr "Tagata faʻaliliu (%s)"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:179
+msgid "Translators"
+msgstr "Tagata faʻaliliu"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/typing/typing.py:74
+msgid "Type"
+msgstr "Tāipe"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:92
+msgid "Unnamed"
+msgstr "Leai se igoa"
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:103
+msgid "Unsaved data"
+msgstr "Faʻamaumauga e leʻi teuina"
+
+#: modules/org/openteacher/interfaces/qt/print/words/words.py:215
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:345
+msgid "Untitled list"
+msgstr "Lisi e leai se ulutala"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:48
+msgid "Version %s"
+msgstr "Lomiga %s"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:49
+msgid "View answer"
+msgstr "Vaʻai le tali"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1001
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:94
+msgid "Warning"
+msgstr "Lapataʻiga"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:82
+msgid "Answer with most errors:"
+msgstr "Tali e tele ai mea sesē:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "yes"
+msgstr "ioe"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:131
+msgid "Already tried"
+msgstr "Ua uma ona taumafai i ai"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:136
+msgid "You lose, the answer was: "
+msgstr "Ua e faiaʻina, o le tali: "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "You need to add items to your test first"
+msgstr "E tatau ona e muamua faʻaopoopo mea i lau suʻega"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:98
+msgid "Start"
+msgstr "Amataga"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:99
+msgid "End"
+msgstr "Faʻaiʻuga"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Documentation in other languages"
+msgstr "Ta‘iala i isi gagana"
+
+#: modules/org/openteacher/interfaces/qt/documentation/documentation.py:153
+msgid "Couldn't open the documentation."
+msgstr ""

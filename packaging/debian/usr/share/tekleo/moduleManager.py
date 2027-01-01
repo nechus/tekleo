@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+#	Copyright 2011-2013, Marten de Vries
+#	Copyright 2026, Nelson Álvarez Sáez
+#
+#	This file is part of Tekleo.
+#
+#	Tekleo is free software: you can redistribute it and/or modify
+#	it under the terms of the GNU General Public License as published by
+#	the Free Software Foundation, either version 3 of the License, or
+#	(at your option) any later version.
+#
+#	Tekleo is distributed in the hope that it will be useful,
+#	but WITHOUT ANY WARRANTY; without even the implied warranty of
+#	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#	GNU General Public License for more details.
+#
+#	You should have received a copy of the GNU General Public License
+#	along with Tekleo.  If not, see <http://www.gnu.org/licenses/>.
+
+import sys
+import os
+import importlib.util
+import moduleFilterer
+
+class ModuleManager(object):
+	"""This class manages modules. It loads them from a directory when
+	   they meet the requirements for being a module, and it offers a
+	   few functions to the initialized modules, like getting resource
+	   paths and handling imports in the module directory.
+
+	"""
+	def __init__(self, modulesPath, *args, **kwargs):
+		super(ModuleManager, self).__init__(*args, **kwargs)
+
+		self.modulesPath = modulesPath
+		self._references = set()
+
+		self._loadModules()
+
+	@staticmethod
+	def _callerOfCallerPath():
+		callerFile = sys._getframe(2).f_code.co_filename
+		return os.path.dirname(callerFile)
+
+	@classmethod
+	def resourcePath(cls, resource):
+		return os.path.join(cls._callerOfCallerPath(), resource)
+
+	@property
+	def mods(self):
+		return moduleFilterer.ModuleFilterer(self._modules)
+
+	def importFrom(self, path, moduleName):
+		candidate = os.path.join(path, moduleName + ".py")
+		if not os.path.isfile(candidate):
+			candidate = os.path.join(path, moduleName, "__init__.py")
+		spec = importlib.util.spec_from_file_location(moduleName, candidate)
+		module = importlib.util.module_from_spec(spec)
+		sys.modules[moduleName] = module
+		spec.loader.exec_module(module)
+		del sys.modules[moduleName]
+		self._references.add(module)
+		return module
+
+	def import_(self, moduleName):
+		return self.importFrom(self._callerOfCallerPath(), moduleName)
+
+	def _loadModules(self):
+		self._modules = set()
+
+		for root, dirs, files in os.walk(self.modulesPath):
+			name = os.path.split(root)[1]
+			valid = (
+				name + ".py" in files and
+				#os.sep so names like random_.py are allowed.
+				not os.sep + "_" in root
+			)
+			if valid:
+				container = self.importFrom(root, name)
+				module = container.init(self)
+				#To compensate for the missing __module__ attribute of
+				#the class Python has when importing normally.
+				path = os.path.join(root, name + ".py")
+				module.__class__.__file__ = os.path.abspath(path)
+				self._modules.add(module)

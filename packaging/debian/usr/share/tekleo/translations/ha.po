@@ -1,0 +1,859 @@
+# Tekleo — catálogo central de la interfaz.
+# Las referencias proceden del código fuente actual.
+msgid ""
+msgstr "Project-Id-Version: Tekleo 0.9\nLanguage: ha\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:549
+msgid "&About"
+msgstr "&Game da"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:548
+msgid "&Documentation"
+msgstr "&Takardun bayani"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:540
+msgid "&Edit"
+msgstr "&Gyara"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:525
+msgid "&File"
+msgstr "&Fayil"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:547
+msgid "&Help"
+msgstr "&Taimako"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:526
+msgid "&New"
+msgstr "&Sabon"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:527
+msgid "&Open"
+msgstr "&Buɗe"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:537
+msgid "&Print"
+msgstr "&Buga"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:538
+msgid "&Quit"
+msgstr "&Fita"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:541
+msgid "&Reverse list"
+msgstr "&Juya jerin"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:535
+msgid "&Save"
+msgstr "&Ajiye"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:542
+msgid "&Settings"
+msgstr "&Saitunan"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:544
+msgid "&View"
+msgstr "&Duba"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:888
+msgid "(Empty)"
+msgstr "(Babu komai)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:154
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:159
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:163
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:188
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:201
+#: modules/org/openteacher/logic/testTypes/words/words.py:153
+msgid "-"
+msgstr "-"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:207
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:208
+msgid "About"
+msgstr "Game da"
+
+#: modules/org/openteacher/logic/listModifiers/sort/sort.py:73
+msgid "Alphabetical order"
+msgstr "Jerin haruffa"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:117
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:139
+msgid "Answer"
+msgstr "Amsa"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:72
+msgid "Answering"
+msgstr "Ana amsawa"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Answers"
+msgstr "Amsoshi"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:84
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:85
+msgid "Artwork"
+msgstr "Zane-zane"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:135
+msgid "Average score:"
+msgstr "Matsakaicin maki:"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:275
+msgid "Back"
+msgstr "Baya"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:255
+msgid "Before you start, choose your preferences for this study session"
+msgstr "Kafin ka fara, zaɓi saitunan wannan zaman karatu."
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:92
+msgid "Bug hunter"
+msgstr "Mai gano kuskure"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:904
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:63
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:93
+msgid "Can't open anymore"
+msgstr "Ba a iya buɗewa yanzu"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:82
+msgid "Can't show the result"
+msgstr "Ba za a iya nuna sakamakon ba"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:465
+msgid "Change lesson settings"
+msgstr "Canza saitunan darasi"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:89
+msgid "Chat channel spammer"
+msgstr "Mai yawan saƙon banza a tashar hira"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:130
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:130
+msgid "Check!"
+msgstr "Duba!"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:102
+msgid "Choose file to open"
+msgstr "Zaɓi fayil ɗin da za a buɗe"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:47
+msgid "Save file"
+msgstr "Ajiye fayil"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:75
+msgid "Click the button to start"
+msgstr "Danna maɓallin don farawa"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:251
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:252
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:254
+msgid "Click the button to start the lesson!"
+msgstr "Danna maɓallin don fara darasin!"
+
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:56
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:67
+msgid "Close"
+msgstr "Rufe"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:998
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:90
+msgid "Close tab"
+msgstr "Rufe shafin"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Clue (optional)"
+msgstr "Taimako (na zaɓi)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:54
+msgid "Completed"
+msgstr "An kammala"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:202
+msgid "Completed: %s"
+msgstr "An kammala: %s"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:99
+msgid "Converting to .tklo"
+msgstr "Ana juyawa zuwa .tklo"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:72
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:73
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:74
+msgid "Core developer"
+msgstr "Babban mai haɓakawa"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:120
+msgid "Correct"
+msgstr "Daidai"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:116
+msgid "Correct answer: <b>{answers}</b>"
+msgstr "Amsa madaidaiciya: <b>{answers}</b>"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:114
+msgid "Correct answer: <b>{answers}</b> [{diff}]"
+msgstr "Amsa madaidaiciya: <b>{answers}</b> [{diff}]"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:131
+msgid "Correct anyway"
+msgstr "A ɗauka daidai duk da haka"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:145
+msgid "Corrected: %s"
+msgstr "An gyara: %s"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:215
+msgid "Couldn't open the file, because the file type is unknown or it can't be shown."
+msgstr "Ba a iya buɗe fayil ɗin ba, domin ba a san nau'in fayil ɗin ba ko ba za a iya nuna shi ba."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:217
+msgid "Couldn't open the file, is it still there and do we have the right to open it?"
+msgstr "Ba a iya buɗe fayil ɗin ba, shin yana nan kuma muna da damar buɗe shi?"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:219
+msgid "Couldn't open the file, it seems to be corrupted."
+msgstr "Ba a iya buɗe fayil ɗin ba, da alama ya lalace."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:280
+msgid "Couldn't save the file, is there enough free disk space and do we have the right to write to the specified location?"
+msgstr "Ba a iya adana fayil ɗin ba, shin akwai isasshen sarari a faifai kuma muna da damar rubutawa a wurin da aka kayyade?"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:258
+msgid "Create lesson"
+msgstr "Ƙirƙiri darasi"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:170
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:529
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:67
+msgid "Create lesson by entering plain text"
+msgstr "Ƙirƙiri darasi ta shigar da rubutu marar tsari"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:559
+msgid "Create new lesson"
+msgstr "Ƙirƙiri sabon darasi"
+
+#: modules/org/openteacher/data/chars/cyrillic/cyrillic.py:75
+msgid "Cyrillic alphabet"
+msgstr "Haruffan Sirilik"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:52
+msgid "Date"
+msgstr "Kwanan wata"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:81
+msgid "Debian/Ubuntu packager"
+msgstr "Mai haɗa fakitin Debian/Ubuntu"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:999
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:91
+msgid "Do you want to close the \"Lesson history\" tab?"
+msgstr "Kuna son rufe shafin “Tarihin darasi”?"
+
+#: modules/org/openteacher/logic/lessonTypes/allOnce/allOnce.py:139
+msgid "Each item once"
+msgstr "Kowane abu sau ɗaya"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Empty question or answer"
+msgstr "Tambaya ko amsa babu komai"
+
+#: modules/org/openteacher/data/chars/ipa/ipa.py:47
+msgid "English Phonetics"
+msgstr "Fonetik na Turanci"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:66
+msgid "Enter the plain text in the text area. Put each question on a new line and separate it from its answer with an equals sign ( = ) or a tab."
+msgstr "Shigar da rubutu marar tsari a akwatin rubutu. Rubuta kowace tambaya a sabon layi ka raba ta da amsarta da alamar daidai ( = ) ko tab."
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:254
+msgid "Fade duration when wrong (milliseconds)"
+msgstr "Tsawon ɓacewar launi idan an yi kuskure (millisekand)"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:232
+msgid "File opened successfully."
+msgstr "An buɗe fayil ɗin cikin nasara."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:285
+msgid "File saved successfully."
+msgstr "An ajiye fayil ɗin cikin nasara."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:116
+msgid "Full license text"
+msgstr "Cikakken rubutun lasisi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:545
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:563
+msgid "Fullscreen"
+msgstr "Cikakken allo"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:51
+msgctxt "org/openteacher/logic/noteCalculatorChooser"
+msgid "General"
+msgstr "Gaba ɗaya"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:118
+msgid "Given answer"
+msgstr "Amsar da aka bayar"
+
+#: modules/org/openteacher/data/chars/greek/greek.py:74
+msgid "Greek alphabet"
+msgstr "Haruffan Girka"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:209
+msgid "hanged man"
+msgstr "mutumin da aka rataye"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:345
+msgid "Hangman"
+msgstr "Rataye"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:132
+msgid "Highest score:"
+msgstr "Mafi girman maki:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:90
+msgid "Hint:"
+msgstr "Taimako:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:71
+msgid "I was right"
+msgstr "Na yi daidai"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:72
+msgid "I was wrong"
+msgstr "Na yi kuskure"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Information after answering (optional)"
+msgstr "Bayani bayan amsawa (na zaɓi)"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:62
+#: modules/org/openteacher/logic/savers/txt/txt.py:57
+msgid "Input and output"
+msgstr "Shigarwa da fitarwa"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:623
+msgid "Instructions:"
+msgstr "Umarnai:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:929
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:951
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:564
+msgid "Interface language"
+msgstr "Harshen manhaja"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:905
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:64
+msgid "It's not possible anymore to open this kind of list."
+msgstr "Ba a iya buɗe irin wannan jerin yanzu."
+
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:94
+msgid "It's not possible anymore to open this list."
+msgstr "Ba a iya buɗe wannan jerin yanzu."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:93
+msgid "Legacy .otwd file"
+msgstr "Tsohon fayil na .otwd"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:39
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:86
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:255
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:256
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:195
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:196
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:941
+msgid "Lesson"
+msgstr "Darasi"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1088
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:376
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:531
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:88
+msgid "Lesson history"
+msgstr "Tarihin darasi"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:934
+msgid "Lesson type"
+msgstr "Nau'in darasi"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:93
+msgid "Lesson: %s"
+msgstr "Darasi: %s"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:92
+msgid "Lessons"
+msgstr "Darussa"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:209
+msgid "License"
+msgstr "Lasisi"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:935
+msgid "List entry order"
+msgstr "Tsarin abubuwan jerin"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:138
+msgid "Lowest score:"
+msgstr "Mafi ƙarancin maki:"
+
+#: modules/org/openteacher/data/chars/math/math.py:49
+msgid "Math"
+msgstr "Lissafi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Menu"
+msgstr "Menu"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:56
+msgid "Minimum space between question and answer"
+msgstr "Mafi ƙarancin tazara tsakanin tambaya da amsa"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:80
+msgid "Missing equals sign or tab"
+msgstr "Alamar daidai (=) ko tab ba ta nan"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:138
+msgid "Mistakes:  "
+msgstr "Kurakurai:  "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:468
+msgid "Next"
+msgstr "Na gaba"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "no"
+msgstr "a'a"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "Not enough items"
+msgstr "Abubuwa ba su isa ba"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:528
+msgid "Open &into current list"
+msgstr "Buɗe &zuwa jerin yanzu"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:560
+msgid "Open file"
+msgstr "Buɗe fayil"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:792
+msgid "Open from file"
+msgstr "Buɗe daga fayil"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:52
+msgid "Open Teaching Words"
+msgstr "Open Teaching Words"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:626
+msgid "Open the Study tab"
+msgstr "Buɗe shafin “Nazari”"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:272
+msgid "Opened file into the current list successfully."
+msgstr "An buɗe fayil ɗin cikin jerin yanzu cikin nasara."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:55
+msgid "OpenTeacher 3.x files"
+msgstr "Fayilolin OpenTeacher 3.x"
+
+#: modules/org/openteacher/data/metadata/metadata.py:59
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:210
+msgid "OpenTeacher authors"
+msgstr "Marubutan OpenTeacher"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:77
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:78
+msgid "Patches contributor"
+msgstr "Mai ba da gudummawar gyare-gyare"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:61
+msgid "Pause"
+msgstr "Dakata"
+
+#: modules/org/openteacher/logic/noteCalculators/percents/percents.py:81
+msgid "Percents"
+msgstr "Kashi bisa ɗari"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:53
+msgid "Plain text (.txt)"
+msgstr "Rubutu tsantsa (.txt)"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Please enter at least one question and one answer for every entry."
+msgstr "Da fatan za a shigar da aƙalla tambaya ɗaya da amsa ɗaya ga kowane abu a jerin."
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:81
+msgid "Please make sure every line contains an '='-sign or tab between the questions and answers."
+msgstr "Da fatan za a tabbatar kowane layi yana ɗauke da alamar '=' ko tab tsakanin tambayoyi da amsoshi."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:141
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:171
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:562
+msgid "Preferences"
+msgstr "Saitunan"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:47
+msgid "Project website"
+msgstr "Shafin intanet na aikin"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:116
+msgid "Question"
+msgstr "Tambaya"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:466
+msgid "Question:"
+msgstr "Tambaya:"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Questions"
+msgstr "Tambayoyi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:568
+msgid "Quit"
+msgstr "Fita"
+
+#: modules/org/openteacher/logic/listModifiers/random_/random_.py:69
+msgid "Random"
+msgstr "Bazuwar"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:530
+msgid "Recently opened"
+msgstr "An buɗe kwanan nan"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:625
+msgid "Remove selected row(s)"
+msgstr "Cire layin da aka zaɓa"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:190
+msgid "Repeat"
+msgstr "Maimaita"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:194
+msgid "Repeat mode fade duration (milliseconds)"
+msgstr "Tsawon ɓacewa a yanayin maimaitawa (millisekand)"
+
+#: modules/org/openteacher/logic/execute/execute.py:168
+msgid "Restart Tekleo for this setting to take effect."
+msgstr "Sake kunna Tekleo domin wannan saiti ya fara aiki."
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:179
+msgid "Results"
+msgstr "Sakamako"
+
+#: modules/org/openteacher/logic/listModifiers/reverse/reverse.py:72
+msgid "Reverse"
+msgstr "Juya"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:561
+msgid "Save"
+msgstr "Ajiye"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:536
+msgid "Save &As"
+msgstr "Ajiye &a matsayin"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:61
+msgid "Save .tklo files with standard formatting"
+msgstr "Ajiye fayilolin .tklo da daidaitaccen tsari"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:37
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:63
+msgid "Saving .tklo"
+msgstr "Ajiye fayilolin .tklo"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:38
+#: modules/org/openteacher/logic/savers/txt/txt.py:58
+msgid "Saving .txt"
+msgstr "Ajiye fayilolin .txt"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:53
+msgid "Score"
+msgstr "Maki"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:50
+msgid "Score format"
+msgstr "Tsarin rubuta maki"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:193
+msgid "Score:"
+msgstr "Maki:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:166
+msgid "Scrambled"
+msgstr "Hargitse"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:316
+msgid "Select the interface language"
+msgstr "Zaɓi harshen manhaja"
+
+#: modules/org/openteacher/logic/itemModifiers/foreignKnown/foreignKnown.py:66
+msgid "Show me the answers instead"
+msgstr "Nuna mini amsoshi maimakon tambayoyi"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:132
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:50
+msgid "Skip"
+msgstr "Tsallake"
+
+#: modules/org/openteacher/logic/lessonTypes/smart/smart.py:164
+msgid "Smart"
+msgstr "Mai wayo"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:76
+msgid "Start!"
+msgstr "Fara!"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1068
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:87
+msgid "Study"
+msgstr "Nazari"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:317
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:318
+#: modules/org/openteacher/interfaces/qt/settingsWidget/language/language.py:31
+msgid "System default"
+msgstr "Tsohon tsarin na'ura"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:52
+msgid "Tekleo file (.tklo)"
+msgstr "Fayil na Tekleo (.tklo)"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:54
+msgid "Tekleo files"
+msgstr "Fayilolin Tekleo"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:83
+msgid "The resulting list cannot be displayed."
+msgstr "Ba za a iya nuna jerin da aka samu ba."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:250
+msgid "The selected file is not compatible with the current lesson."
+msgstr "Fayil ɗin da aka zaɓa bai dace da darasin yanzu ba."
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:202
+msgid "Think"
+msgstr "Tunani"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:48
+msgid "Think about the answer, and press the 'View answer' button when you're done."
+msgstr "Yi tunani a kan amsar, sannan ka danna maɓallin 'Duba amsa' idan ka gama."
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:68
+msgid "Thinking"
+msgstr "Ana tunani"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:94
+msgid "This file was created with OpenTeacher. It may have compatibility issues with Tekleo and any changes will be saved in .tklo format."
+msgstr "An ƙirƙiri wannan fayil da OpenTeacher. Ana iya samun matsalolin jituwa da Tekleo, kuma za a ajiye duk canje-canje a tsarin .tklo."
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:100
+msgid "This lesson came from a legacy .otwd file and will be saved as .tklo (the original .otwd file will not be overwritten)."
+msgstr "Wannan darasi ya fito daga tsohon fayil na .otwd kuma za a ajiye shi a tsarin .tklo (ba za a rubuta a kan asalin fayil ɗin .otwd ba)."
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:104
+msgid "This will close the lesson. Any unsaved items or results will be lost. Are you sure?"
+msgstr "Wannan zai rufe darasin. Abubuwa ko sakamakon da ba a ajiye ba za su ɓace. Kun tabbata?"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1002
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:95
+msgid "This will end your study session. Any unsaved items or results will be lost. Do you want to close this tab?"
+msgstr "Wannan zai ƙare zaman nazari. Abubuwa ko sakamakon da ba a ajiye ba za su ɓace. Kuna son rufe wannan shafin?"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:622
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:208
+#: modules/org/openteacher/logic/testTypes/words/words.py:110
+msgid "Title:"
+msgstr "Take:"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:551
+msgid "Toolbar"
+msgstr "Kayan aiki"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:86
+msgid "Topography maps"
+msgstr "Taswirorin yanayin ƙasa"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:216
+msgid "Total thinking time: %s minutes"
+msgstr "Jimillar lokacin tunani: mintuna %s"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:207
+msgid "Total thinking time: %s second"
+msgid_plural "Total thinking time: %s seconds"
+msgstr[0] "Jimillar lokacin tunani: daƙiƙa %s"
+msgstr[1] "Jimillar lokacin tunani: daƙiƙu %s"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:100
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:101
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:102
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:103
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:104
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:105
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:106
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:107
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:108
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:109
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:110
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:111
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:112
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:113
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:114
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:115
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:116
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:117
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:118
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:119
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:120
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:121
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:122
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:123
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:124
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:125
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:126
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:127
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:128
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:129
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:130
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:131
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:132
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:133
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:134
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:135
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:136
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:137
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:138
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:139
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:140
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:141
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:142
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:143
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:144
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:145
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:146
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:147
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:148
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:149
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:150
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:151
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:152
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:153
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:154
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:155
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:156
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:157
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:158
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:159
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:160
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:161
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:162
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:163
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:164
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:165
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:166
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:167
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:168
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:169
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:170
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:171
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:172
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:173
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:174
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:175
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:176
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:177
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:178
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:179
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:180
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:181
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:182
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:183
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:184
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:185
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:186
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:187
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:188
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:189
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:190
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:191
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:192
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:97
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:98
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:99
+msgid "Translator (%s)"
+msgstr "Mai fassara (%s)"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:179
+msgid "Translators"
+msgstr "Masu fassara"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/typing/typing.py:74
+msgid "Type"
+msgstr "Rubuta"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:92
+msgid "Unnamed"
+msgstr "Ba shi da suna"
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:103
+msgid "Unsaved data"
+msgstr "Bayanan da ba a ajiye ba"
+
+#: modules/org/openteacher/interfaces/qt/print/words/words.py:215
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:345
+msgid "Untitled list"
+msgstr "Jeri marar take"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:48
+msgid "Version %s"
+msgstr "Siga %s"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:49
+msgid "View answer"
+msgstr "Duba amsa"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1001
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:94
+msgid "Warning"
+msgstr "Gargaɗi"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:82
+msgid "Answer with most errors:"
+msgstr "Amsar da aka fi yi wa kuskure:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "yes"
+msgstr "eh"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:131
+msgid "Already tried"
+msgstr "An riga an gwada"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:136
+msgid "You lose, the answer was: "
+msgstr "Ka yi rashin nasara, amsar ita ce: "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "You need to add items to your test first"
+msgstr "Kana buƙatar ƙara abubuwa zuwa gwajinka da farko"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:98
+msgid "Start"
+msgstr "Farawa"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:99
+msgid "End"
+msgstr "Ƙarshe"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Documentation in other languages"
+msgstr "Takardu a wasu harsuna"
+
+#: modules/org/openteacher/interfaces/qt/documentation/documentation.py:153
+msgid "Couldn't open the documentation."
+msgstr ""

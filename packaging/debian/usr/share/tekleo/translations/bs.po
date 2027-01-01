@@ -1,0 +1,860 @@
+# Tekleo — catálogo central de la interfaz.
+# Las referencias proceden del código fuente actual.
+msgid ""
+msgstr "Project-Id-Version: Tekleo 0.9\nLanguage: bs\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:549
+msgid "&About"
+msgstr "&O programu"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:548
+msgid "&Documentation"
+msgstr "&Dokumentacija"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:540
+msgid "&Edit"
+msgstr "&Uredi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:525
+msgid "&File"
+msgstr "&Datoteka"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:547
+msgid "&Help"
+msgstr "&Pomoć"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:526
+msgid "&New"
+msgstr "&Nova"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:527
+msgid "&Open"
+msgstr "&Otvori"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:537
+msgid "&Print"
+msgstr "&Štampaj"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:538
+msgid "&Quit"
+msgstr "&Izlaz"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:541
+msgid "&Reverse list"
+msgstr "&Obrni redoslijed liste"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:535
+msgid "&Save"
+msgstr "&Sačuvaj"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:542
+msgid "&Settings"
+msgstr "&Postavke"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:544
+msgid "&View"
+msgstr "P&rikaz"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:888
+msgid "(Empty)"
+msgstr "(Prazno)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:154
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:159
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:163
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:188
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:201
+#: modules/org/openteacher/logic/testTypes/words/words.py:153
+msgid "-"
+msgstr "-"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:207
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:208
+msgid "About"
+msgstr "O programu"
+
+#: modules/org/openteacher/logic/listModifiers/sort/sort.py:73
+msgid "Alphabetical order"
+msgstr "Abecednim redom"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:117
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:139
+msgid "Answer"
+msgstr "Odgovor"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:72
+msgid "Answering"
+msgstr "Odgovaranje"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Answers"
+msgstr "Odgovori"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:84
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:85
+msgid "Artwork"
+msgstr "Grafika"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:135
+msgid "Average score:"
+msgstr "Prosječan rezultat:"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:275
+msgid "Back"
+msgstr "Nazad"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:255
+msgid "Before you start, choose your preferences for this study session"
+msgstr "Prije početka odaberi postavke za ovu sesiju vježbanja"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:92
+msgid "Bug hunter"
+msgstr "Pronalazač grešaka"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:904
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:63
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:93
+msgid "Can't open anymore"
+msgstr "Više se ne može otvoriti"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:82
+msgid "Can't show the result"
+msgstr "Rezultat se ne može prikazati"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:465
+msgid "Change lesson settings"
+msgstr "Promijeni postavke lekcije"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:89
+msgid "Chat channel spammer"
+msgstr "Pošiljalac neželjenih poruka u kanalu za razgovor"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:130
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:130
+msgid "Check!"
+msgstr "Provjeri!"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:102
+msgid "Choose file to open"
+msgstr "Odaberite datoteku za otvaranje"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:47
+msgid "Save file"
+msgstr "Sačuvaj datoteku"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:75
+msgid "Click the button to start"
+msgstr "Klikni dugme za početak"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:251
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:252
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:254
+msgid "Click the button to start the lesson!"
+msgstr "Klikni dugme da započneš lekciju!"
+
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:56
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:67
+msgid "Close"
+msgstr "Zatvori"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:998
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:90
+msgid "Close tab"
+msgstr "Zatvori karticu"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Clue (optional)"
+msgstr "Savjet (opcionalno)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:54
+msgid "Completed"
+msgstr "Završeno"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:202
+msgid "Completed: %s"
+msgstr "Završeno: %s"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:99
+msgid "Converting to .tklo"
+msgstr "Pretvaranje u .tklo"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:72
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:73
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:74
+msgid "Core developer"
+msgstr "Glavni programer"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:120
+msgid "Correct"
+msgstr "Tačno"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:116
+msgid "Correct answer: <b>{answers}</b>"
+msgstr "Tačan odgovor: <b>{answers}</b>"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:114
+msgid "Correct answer: <b>{answers}</b> [{diff}]"
+msgstr "Tačan odgovor: <b>{answers}</b> [{diff}]"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:131
+msgid "Correct anyway"
+msgstr "Ipak priznaj kao tačno"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:145
+msgid "Corrected: %s"
+msgstr "Ispravljeno: %s"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:215
+msgid "Couldn't open the file, because the file type is unknown or it can't be shown."
+msgstr "Datoteka se nije mogla otvoriti jer je njen tip nepoznat ili se ne može prikazati."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:217
+msgid "Couldn't open the file, is it still there and do we have the right to open it?"
+msgstr "Datoteka se nije mogla otvoriti. Postoji li još i imamo li dozvolu da je otvorimo?"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:219
+msgid "Couldn't open the file, it seems to be corrupted."
+msgstr "Datoteka se nije mogla otvoriti. Izgleda da je oštećena."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:280
+msgid "Couldn't save the file, is there enough free disk space and do we have the right to write to the specified location?"
+msgstr "Datoteka se nije mogla sačuvati. Ima li dovoljno slobodnog prostora na disku i imamo li dozvolu za upis na odabrano mjesto?"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:258
+msgid "Create lesson"
+msgstr "Napravi lekciju"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:170
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:529
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:67
+msgid "Create lesson by entering plain text"
+msgstr "Napravi lekciju unosom običnog teksta"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:559
+msgid "Create new lesson"
+msgstr "Napravi novu lekciju"
+
+#: modules/org/openteacher/data/chars/cyrillic/cyrillic.py:75
+msgid "Cyrillic alphabet"
+msgstr "Ćirilica"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:52
+msgid "Date"
+msgstr "Datum"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:81
+msgid "Debian/Ubuntu packager"
+msgstr "Održavalac paketa za Debian/Ubuntu"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:999
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:91
+msgid "Do you want to close the \"Lesson history\" tab?"
+msgstr "Želite li zatvoriti karticu „Historija lekcije”?"
+
+#: modules/org/openteacher/logic/lessonTypes/allOnce/allOnce.py:139
+msgid "Each item once"
+msgstr "Svaka stavka jednom"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Empty question or answer"
+msgstr "Prazno pitanje ili odgovor"
+
+#: modules/org/openteacher/data/chars/ipa/ipa.py:47
+msgid "English Phonetics"
+msgstr "Engleska fonetika"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:66
+msgid "Enter the plain text in the text area. Put each question on a new line and separate it from its answer with an equals sign ( = ) or a tab."
+msgstr "Unesite obični tekst u polje za tekst. Napišite svako pitanje u novi red i odvojite ga od odgovora znakom jednakosti ( = ) ili tabulatorom."
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:254
+msgid "Fade duration when wrong (milliseconds)"
+msgstr "Trajanje postepenog nestajanja kod pogrešnog odgovora (milisekunde)"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:232
+msgid "File opened successfully."
+msgstr "Datoteka je uspješno otvorena."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:285
+msgid "File saved successfully."
+msgstr "Datoteka je uspješno sačuvana."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:116
+msgid "Full license text"
+msgstr "Cijeli tekst licence"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:545
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:563
+msgid "Fullscreen"
+msgstr "Cijeli ekran"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:51
+msgctxt "org/openteacher/logic/noteCalculatorChooser"
+msgid "General"
+msgstr "Opće"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:118
+msgid "Given answer"
+msgstr "Uneseni odgovor"
+
+#: modules/org/openteacher/data/chars/greek/greek.py:74
+msgid "Greek alphabet"
+msgstr "Grčki alfabet"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:209
+msgid "hanged man"
+msgstr "obješeni čovjek"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:345
+msgid "Hangman"
+msgstr "Vješala"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:132
+msgid "Highest score:"
+msgstr "Najviši rezultat:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:90
+msgid "Hint:"
+msgstr "Savjet:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:71
+msgid "I was right"
+msgstr "Moj odgovor je tačan"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:72
+msgid "I was wrong"
+msgstr "Moj odgovor je pogrešan"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Information after answering (optional)"
+msgstr "Informacije nakon odgovora (opcionalno)"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:62
+#: modules/org/openteacher/logic/savers/txt/txt.py:57
+msgid "Input and output"
+msgstr "Ulaz i izlaz"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:623
+msgid "Instructions:"
+msgstr "Upute:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:929
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:951
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:564
+msgid "Interface language"
+msgstr "Jezik interfejsa"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:905
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:64
+msgid "It's not possible anymore to open this kind of list."
+msgstr "Ova vrsta liste više se ne može otvoriti."
+
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:94
+msgid "It's not possible anymore to open this list."
+msgstr "Ova lista se više ne može otvoriti."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:93
+msgid "Legacy .otwd file"
+msgstr "Datoteka starog formata .otwd"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:39
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:86
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:255
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:256
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:195
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:196
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:941
+msgid "Lesson"
+msgstr "Lekcija"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1088
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:376
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:531
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:88
+msgid "Lesson history"
+msgstr "Historija lekcije"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:934
+msgid "Lesson type"
+msgstr "Vrsta lekcije"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:93
+msgid "Lesson: %s"
+msgstr "Lekcija: %s"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:92
+msgid "Lessons"
+msgstr "Lekcije"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:209
+msgid "License"
+msgstr "Licenca"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:935
+msgid "List entry order"
+msgstr "Redoslijed stavki liste"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:138
+msgid "Lowest score:"
+msgstr "Najniži rezultat:"
+
+#: modules/org/openteacher/data/chars/math/math.py:49
+msgid "Math"
+msgstr "Matematika"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Menu"
+msgstr "Meni"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:56
+msgid "Minimum space between question and answer"
+msgstr "Najmanji razmak između pitanja i odgovora"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:80
+msgid "Missing equals sign or tab"
+msgstr "Nedostaje znak jednakosti ili tabulator"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:138
+msgid "Mistakes:  "
+msgstr "Greške:  "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:468
+msgid "Next"
+msgstr "Dalje"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "no"
+msgstr "ne"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "Not enough items"
+msgstr "Nedovoljno stavki"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:528
+msgid "Open &into current list"
+msgstr "Otvori u &trenutnoj listi"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:560
+msgid "Open file"
+msgstr "Otvori datoteku"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:792
+msgid "Open from file"
+msgstr "Otvori iz datoteke"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:52
+msgid "Open Teaching Words"
+msgstr "Open Teaching Words"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:626
+msgid "Open the Study tab"
+msgstr "Otvori karticu „Uči”"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:272
+msgid "Opened file into the current list successfully."
+msgstr "Datoteka je uspješno otvorena u trenutnoj listi."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:55
+msgid "OpenTeacher 3.x files"
+msgstr "Datoteke OpenTeachera 3.x"
+
+#: modules/org/openteacher/data/metadata/metadata.py:59
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:210
+msgid "OpenTeacher authors"
+msgstr "Autori OpenTeachera"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:77
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:78
+msgid "Patches contributor"
+msgstr "Saradnik na ispravkama koda"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:61
+msgid "Pause"
+msgstr "Pauza"
+
+#: modules/org/openteacher/logic/noteCalculators/percents/percents.py:81
+msgid "Percents"
+msgstr "Postoci"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:53
+msgid "Plain text (.txt)"
+msgstr "Obični tekst (.txt)"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Please enter at least one question and one answer for every entry."
+msgstr "Unesite barem jedno pitanje i jedan odgovor za svaku stavku."
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:81
+msgid "Please make sure every line contains an '='-sign or tab between the questions and answers."
+msgstr "Provjerite sadrži li svaki red znak jednakosti ( = ) ili tabulator između pitanja i odgovora."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:141
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:171
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:562
+msgid "Preferences"
+msgstr "Postavke"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:47
+msgid "Project website"
+msgstr "Web-stranica projekta"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:116
+msgid "Question"
+msgstr "Pitanje"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:466
+msgid "Question:"
+msgstr "Pitanje:"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Questions"
+msgstr "Pitanja"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:568
+msgid "Quit"
+msgstr "Izlaz"
+
+#: modules/org/openteacher/logic/listModifiers/random_/random_.py:69
+msgid "Random"
+msgstr "Nasumični redoslijed"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:530
+msgid "Recently opened"
+msgstr "Nedavno otvoreno"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:625
+msgid "Remove selected row(s)"
+msgstr "Ukloni odabrane redove"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:190
+msgid "Repeat"
+msgstr "Ponovi"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:194
+msgid "Repeat mode fade duration (milliseconds)"
+msgstr "Trajanje postepenog nestajanja u načinu ponavljanja (milisekunde)"
+
+#: modules/org/openteacher/logic/execute/execute.py:168
+msgid "Restart Tekleo for this setting to take effect."
+msgstr "Ponovo pokrenite Tekleo da bi se ova postavka primijenila."
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:179
+msgid "Results"
+msgstr "Rezultati"
+
+#: modules/org/openteacher/logic/listModifiers/reverse/reverse.py:72
+msgid "Reverse"
+msgstr "Obrnuti redoslijed"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:561
+msgid "Save"
+msgstr "Sačuvaj"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:536
+msgid "Save &As"
+msgstr "Sačuvaj &kao"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:61
+msgid "Save .tklo files with standard formatting"
+msgstr "Čuvaj .tklo datoteke sa standardnim formatiranjem"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:37
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:63
+msgid "Saving .tklo"
+msgstr "Čuvanje .tklo datoteka"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:38
+#: modules/org/openteacher/logic/savers/txt/txt.py:58
+msgid "Saving .txt"
+msgstr "Čuvanje .txt datoteka"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:53
+msgid "Score"
+msgstr "Rezultat"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:50
+msgid "Score format"
+msgstr "Format rezultata"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:193
+msgid "Score:"
+msgstr "Rezultat:"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:166
+msgid "Scrambled"
+msgstr "Izmiješana slova"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:316
+msgid "Select the interface language"
+msgstr "Odaberite jezik interfejsa"
+
+#: modules/org/openteacher/logic/itemModifiers/foreignKnown/foreignKnown.py:66
+msgid "Show me the answers instead"
+msgstr "Prikaži mi odgovore umjesto pitanja"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:132
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:50
+msgid "Skip"
+msgstr "Preskoči"
+
+#: modules/org/openteacher/logic/lessonTypes/smart/smart.py:164
+msgid "Smart"
+msgstr "Pametni"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:76
+msgid "Start!"
+msgstr "Počni!"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1068
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:87
+msgid "Study"
+msgstr "Uči"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:317
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:318
+#: modules/org/openteacher/interfaces/qt/settingsWidget/language/language.py:31
+msgid "System default"
+msgstr "Zadani jezik sistema"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:52
+msgid "Tekleo file (.tklo)"
+msgstr "Datoteka Teklea (.tklo)"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:54
+msgid "Tekleo files"
+msgstr "Datoteke Teklea"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:83
+msgid "The resulting list cannot be displayed."
+msgstr "Dobijena lista se ne može prikazati."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:250
+msgid "The selected file is not compatible with the current lesson."
+msgstr "Odabrana datoteka nije kompatibilna s trenutnom lekcijom."
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:202
+msgid "Think"
+msgstr "Razmisli"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:48
+msgid "Think about the answer, and press the 'View answer' button when you're done."
+msgstr "Razmisli o odgovoru i klikni dugme „Prikaži odgovor” kada završiš."
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:68
+msgid "Thinking"
+msgstr "Razmišljanje"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:94
+msgid "This file was created with OpenTeacher. It may have compatibility issues with Tekleo and any changes will be saved in .tklo format."
+msgstr "Ova datoteka je napravljena u programu OpenTeacher. Mogući su problemi s kompatibilnošću s Tekleom, a sve promjene će se sačuvati u formatu .tklo."
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:100
+msgid "This lesson came from a legacy .otwd file and will be saved as .tklo (the original .otwd file will not be overwritten)."
+msgstr "Ova lekcija potiče iz datoteke starog formata .otwd i bit će sačuvana kao .tklo (izvorna .otwd datoteka neće biti prepisana)."
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:104
+msgid "This will close the lesson. Any unsaved items or results will be lost. Are you sure?"
+msgstr "Ovo će zatvoriti lekciju. Nesačuvane stavke ili rezultati bit će izgubljeni. Jeste li sigurni?"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1002
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:95
+msgid "This will end your study session. Any unsaved items or results will be lost. Do you want to close this tab?"
+msgstr "Ovo će završiti sesiju učenja. Nesačuvane stavke ili rezultati bit će izgubljeni. Želite li zatvoriti ovu karticu?"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:622
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:208
+#: modules/org/openteacher/logic/testTypes/words/words.py:110
+msgid "Title:"
+msgstr "Naslov:"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:551
+msgid "Toolbar"
+msgstr "Alatna traka"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:86
+msgid "Topography maps"
+msgstr "Topografske karte"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:216
+msgid "Total thinking time: %s minutes"
+msgstr "Ukupno vrijeme razmišljanja: %s min."
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:207
+msgid "Total thinking time: %s second"
+msgid_plural "Total thinking time: %s seconds"
+msgstr[0] "Ukupno vrijeme razmišljanja: %s sekunda"
+msgstr[1] "Ukupno vrijeme razmišljanja: %s sekunde"
+msgstr[2] "Ukupno vrijeme razmišljanja: %s sekundi"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:100
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:101
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:102
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:103
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:104
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:105
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:106
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:107
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:108
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:109
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:110
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:111
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:112
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:113
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:114
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:115
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:116
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:117
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:118
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:119
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:120
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:121
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:122
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:123
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:124
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:125
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:126
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:127
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:128
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:129
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:130
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:131
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:132
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:133
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:134
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:135
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:136
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:137
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:138
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:139
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:140
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:141
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:142
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:143
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:144
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:145
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:146
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:147
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:148
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:149
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:150
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:151
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:152
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:153
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:154
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:155
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:156
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:157
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:158
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:159
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:160
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:161
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:162
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:163
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:164
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:165
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:166
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:167
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:168
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:169
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:170
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:171
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:172
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:173
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:174
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:175
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:176
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:177
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:178
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:179
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:180
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:181
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:182
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:183
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:184
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:185
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:186
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:187
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:188
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:189
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:190
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:191
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:192
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:97
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:98
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:99
+msgid "Translator (%s)"
+msgstr "Prevodilac (%s)"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:179
+msgid "Translators"
+msgstr "Prevodioci"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/typing/typing.py:74
+msgid "Type"
+msgstr "Piši"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:92
+msgid "Unnamed"
+msgstr "Bez naziva"
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:103
+msgid "Unsaved data"
+msgstr "Nesačuvani podaci"
+
+#: modules/org/openteacher/interfaces/qt/print/words/words.py:215
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:345
+msgid "Untitled list"
+msgstr "Lista bez naslova"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:48
+msgid "Version %s"
+msgstr "Verzija %s"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:49
+msgid "View answer"
+msgstr "Prikaži odgovor"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1001
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:94
+msgid "Warning"
+msgstr "Upozorenje"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:82
+msgid "Answer with most errors:"
+msgstr "Odgovor s najviše grešaka:"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "yes"
+msgstr "da"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:131
+msgid "Already tried"
+msgstr "Već pokušano"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:136
+msgid "You lose, the answer was: "
+msgstr "Nisi uspio/la. Odgovor je bio: "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "You need to add items to your test first"
+msgstr "Prvo trebaš dodati stavke u test"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:98
+msgid "Start"
+msgstr "Početak"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:99
+msgid "End"
+msgstr "Kraj"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Documentation in other languages"
+msgstr "Dokumentacija na drugim jezicima"
+
+#: modules/org/openteacher/interfaces/qt/documentation/documentation.py:153
+msgid "Couldn't open the documentation."
+msgstr ""

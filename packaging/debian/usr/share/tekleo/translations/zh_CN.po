@@ -1,0 +1,858 @@
+# Tekleo — catálogo central de la interfaz.
+# Las referencias proceden del código fuente actual.
+msgid ""
+msgstr "Project-Id-Version: Tekleo 0.9\nLanguage: zh_CN\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:549
+msgid "&About"
+msgstr "关于(&A)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:548
+msgid "&Documentation"
+msgstr "文档(&D)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:540
+msgid "&Edit"
+msgstr "编辑(&E)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:525
+msgid "&File"
+msgstr "文件(&F)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:547
+msgid "&Help"
+msgstr "帮助(&H)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:526
+msgid "&New"
+msgstr "新建(&N)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:527
+msgid "&Open"
+msgstr "&打开"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:537
+msgid "&Print"
+msgstr "打印(&P)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:538
+msgid "&Quit"
+msgstr "退出(&Q)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:541
+msgid "&Reverse list"
+msgstr "&逆序列表"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:535
+msgid "&Save"
+msgstr "保存(&S)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:542
+msgid "&Settings"
+msgstr "设置(&S)"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:544
+msgid "&View"
+msgstr "&查看"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:888
+msgid "(Empty)"
+msgstr "(空)"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:154
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:159
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:163
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:188
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:201
+#: modules/org/openteacher/logic/testTypes/words/words.py:153
+msgid "-"
+msgstr "-"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:207
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:208
+msgid "About"
+msgstr "关于"
+
+#: modules/org/openteacher/logic/listModifiers/sort/sort.py:73
+msgid "Alphabetical order"
+msgstr "按字母顺序"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:117
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:139
+msgid "Answer"
+msgstr "答案"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:72
+msgid "Answering"
+msgstr "正在作答"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Answers"
+msgstr "答案"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:84
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:85
+msgid "Artwork"
+msgstr "美工"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:135
+msgid "Average score:"
+msgstr "平均得分："
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:275
+msgid "Back"
+msgstr "返回"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:255
+msgid "Before you start, choose your preferences for this study session"
+msgstr "开始前，请选择本次学习的设置。"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:92
+msgid "Bug hunter"
+msgstr "漏洞猎人"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:904
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:63
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:93
+msgid "Can't open anymore"
+msgstr "已无法打开"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:82
+msgid "Can't show the result"
+msgstr "无法显示结果"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:465
+msgid "Change lesson settings"
+msgstr "更改课程设置"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:89
+msgid "Chat channel spammer"
+msgstr "聊天频道刷屏者"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:130
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:130
+msgid "Check!"
+msgstr "检查！"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:102
+msgid "Choose file to open"
+msgstr "选择要打开的文件"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:47
+msgid "Save file"
+msgstr "保存文件"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:75
+msgid "Click the button to start"
+msgstr "点击按钮开始"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:251
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:252
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:254
+msgid "Click the button to start the lesson!"
+msgstr "点击按钮，开始课程！"
+
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:56
+#: modules/org/openteacher/interfaces/qt/dialogShower/dialogShower.py:67
+msgid "Close"
+msgstr "关闭"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:998
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:90
+msgid "Close tab"
+msgstr "关闭标签页"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Clue (optional)"
+msgstr "提示（可选）"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:54
+msgid "Completed"
+msgstr "已完成"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:202
+msgid "Completed: %s"
+msgstr "完成量: %s"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:99
+msgid "Converting to .tklo"
+msgstr "正在转换为 .tklo"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:72
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:73
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:74
+msgid "Core developer"
+msgstr "核心开发者"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:120
+msgid "Correct"
+msgstr "正确"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:116
+msgid "Correct answer: <b>{answers}</b>"
+msgstr "正确答案：<b>{answers}</b>"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:114
+msgid "Correct answer: <b>{answers}</b> [{diff}]"
+msgstr "正确答案：<b>{answers}</b> [{diff}]"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:131
+msgid "Correct anyway"
+msgstr "仍算正确"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:145
+msgid "Corrected: %s"
+msgstr "已更正：%s"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:215
+msgid "Couldn't open the file, because the file type is unknown or it can't be shown."
+msgstr "文件无法打开,文件类型未知或者是文件不能访问."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:217
+msgid "Couldn't open the file, is it still there and do we have the right to open it?"
+msgstr "文件无法打开,你确定有权限打开?"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:219
+msgid "Couldn't open the file, it seems to be corrupted."
+msgstr "文件无法打开,此文件似乎已经损坏."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:280
+msgid "Couldn't save the file, is there enough free disk space and do we have the right to write to the specified location?"
+msgstr "不能保存此文件,是否有足够的磁盘空间和权限写入指定路径?"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:258
+msgid "Create lesson"
+msgstr "创建课程"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:170
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:529
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:67
+msgid "Create lesson by entering plain text"
+msgstr "通过输入纯文本创建课程"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:559
+msgid "Create new lesson"
+msgstr "创建新课程"
+
+#: modules/org/openteacher/data/chars/cyrillic/cyrillic.py:75
+msgid "Cyrillic alphabet"
+msgstr "西里尔字母"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:52
+msgid "Date"
+msgstr "日期"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:81
+msgid "Debian/Ubuntu packager"
+msgstr "Debian/Ubuntu 打包者"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:999
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:91
+msgid "Do you want to close the \"Lesson history\" tab?"
+msgstr "是否关闭“课程历史”标签页？"
+
+#: modules/org/openteacher/logic/lessonTypes/allOnce/allOnce.py:139
+msgid "Each item once"
+msgstr "每项一次"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Empty question or answer"
+msgstr "清空问题或答案"
+
+#: modules/org/openteacher/data/chars/ipa/ipa.py:47
+msgid "English Phonetics"
+msgstr "英语音标"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:66
+msgid "Enter the plain text in the text area. Put each question on a new line and separate it from its answer with an equals sign ( = ) or a tab."
+msgstr "请在文本框中输入纯文本。每个问题占一行，用等号（ = ）或制表符将它与答案分隔开。"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:254
+msgid "Fade duration when wrong (milliseconds)"
+msgstr "答错时的淡出时长（毫秒）"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:232
+msgid "File opened successfully."
+msgstr "文件打开成功."
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:285
+msgid "File saved successfully."
+msgstr "文件保存成功."
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:116
+msgid "Full license text"
+msgstr "完整协议文本"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:545
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:563
+msgid "Fullscreen"
+msgstr "全屏"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:51
+msgctxt "org/openteacher/logic/noteCalculatorChooser"
+msgid "General"
+msgstr "常规"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:118
+msgid "Given answer"
+msgstr "给定的答案"
+
+#: modules/org/openteacher/data/chars/greek/greek.py:74
+msgid "Greek alphabet"
+msgstr "希腊字母"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:209
+msgid "hanged man"
+msgstr "猜字游戏"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:345
+msgid "Hangman"
+msgstr "猜字游戏"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:132
+msgid "Highest score:"
+msgstr "最高得分："
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:90
+msgid "Hint:"
+msgstr "提示："
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:71
+msgid "I was right"
+msgstr "我对了"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:72
+msgid "I was wrong"
+msgstr "我错了"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Information after answering (optional)"
+msgstr "回答后显示的信息（可选）"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:62
+#: modules/org/openteacher/logic/savers/txt/txt.py:57
+msgid "Input and output"
+msgstr "输入与输出"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:623
+msgid "Instructions:"
+msgstr "说明："
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:929
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:951
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:564
+msgid "Interface language"
+msgstr "界面语言"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:905
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:64
+msgid "It's not possible anymore to open this kind of list."
+msgstr "此类列表已无法打开。"
+
+#: modules/org/openteacher/interfaces/qt/recentlyOpenedViewer/recentlyOpenedViewer.py:94
+msgid "It's not possible anymore to open this list."
+msgstr "此列表已无法打开。"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:93
+msgid "Legacy .otwd file"
+msgstr "旧版 .otwd 文件"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:39
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:86
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:255
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:256
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:195
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:196
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:941
+msgid "Lesson"
+msgstr "课程"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1088
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:376
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:531
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:88
+msgid "Lesson history"
+msgstr "课程历史"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:934
+msgid "Lesson type"
+msgstr "课程类型"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:93
+msgid "Lesson: %s"
+msgstr "课程：%s"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/file/file.py:92
+msgid "Lessons"
+msgstr "课程"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:209
+msgid "License"
+msgstr "协议"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:935
+msgid "List entry order"
+msgstr "列表条目顺序"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:138
+msgid "Lowest score:"
+msgstr "最低得分："
+
+#: modules/org/openteacher/data/chars/math/math.py:49
+msgid "Math"
+msgstr "数学"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Menu"
+msgstr "菜单"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:56
+msgid "Minimum space between question and answer"
+msgstr "问题与答案之间的最小间距"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:80
+msgid "Missing equals sign or tab"
+msgstr "缺少等号或制表符"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:138
+msgid "Mistakes:  "
+msgstr "错误:  "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:468
+msgid "Next"
+msgstr "下一个"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "no"
+msgstr "否"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "Not enough items"
+msgstr "没有足够的选项"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:528
+msgid "Open &into current list"
+msgstr "打开&进入当前列表"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:560
+msgid "Open file"
+msgstr "打开文件"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:792
+msgid "Open from file"
+msgstr "从文件打开"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:52
+msgid "Open Teaching Words"
+msgstr "Open Teaching Words"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:626
+msgid "Open the Study tab"
+msgstr "打开“学习”标签页"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:272
+msgid "Opened file into the current list successfully."
+msgstr "成功在当前列表打开文件."
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:55
+msgid "OpenTeacher 3.x files"
+msgstr "OpenTeacher 3.x 文件"
+
+#: modules/org/openteacher/data/metadata/metadata.py:59
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:210
+msgid "OpenTeacher authors"
+msgstr "OpenTeacher 作者"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:77
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:78
+msgid "Patches contributor"
+msgstr "补丁贡献者"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:61
+msgid "Pause"
+msgstr "暂停"
+
+#: modules/org/openteacher/logic/noteCalculators/percents/percents.py:81
+msgid "Percents"
+msgstr "百分比"
+
+#: modules/org/openteacher/logic/savers/txt/txt.py:53
+msgid "Plain text (.txt)"
+msgstr "纯文本（.txt）"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:556
+msgid "Please enter at least one question and one answer for every entry."
+msgstr "请为每个条目输入至少一个问题和一个答案。"
+
+#: modules/org/openteacher/interfaces/qt/enterers/plainTextWords/plainTextWords.py:81
+msgid "Please make sure every line contains an '='-sign or tab between the questions and answers."
+msgstr "请确保每一行的问题和答案之间都包含 '=' 符号或制表符。"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:141
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:171
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:562
+msgid "Preferences"
+msgstr "首选项"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:47
+msgid "Project website"
+msgstr "项目网站"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:116
+msgid "Question"
+msgstr "问题"
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:466
+msgid "Question:"
+msgstr "问题："
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:346
+msgid "Questions"
+msgstr "问题"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:568
+msgid "Quit"
+msgstr "退出"
+
+#: modules/org/openteacher/logic/listModifiers/random_/random_.py:69
+msgid "Random"
+msgstr "随机"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:530
+msgid "Recently opened"
+msgstr "最近打开"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:625
+msgid "Remove selected row(s)"
+msgstr "移除选中的行"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:190
+msgid "Repeat"
+msgstr "重复"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:194
+msgid "Repeat mode fade duration (milliseconds)"
+msgstr "重复模式淡去时长(毫秒)"
+
+#: modules/org/openteacher/logic/execute/execute.py:168
+msgid "Restart Tekleo for this setting to take effect."
+msgstr "请重新启动 Tekleo 以应用此设置。"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:179
+msgid "Results"
+msgstr "成绩"
+
+#: modules/org/openteacher/logic/listModifiers/reverse/reverse.py:72
+msgid "Reverse"
+msgstr "逆序"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:561
+msgid "Save"
+msgstr "保存"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:536
+msgid "Save &As"
+msgstr "另存为(&A)"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:61
+msgid "Save .tklo files with standard formatting"
+msgstr "以标准格式保存 .tklo 文件"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:37
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:63
+msgid "Saving .tklo"
+msgstr ".tklo 文件保存"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/settings/settings.py:38
+#: modules/org/openteacher/logic/savers/txt/txt.py:58
+msgid "Saving .txt"
+msgstr ".txt 文件保存"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:53
+msgid "Score"
+msgstr "得分"
+
+#: modules/org/openteacher/logic/noteCalculatorChooser/noteCalculatorChooser.py:50
+msgid "Score format"
+msgstr "得分格式"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:193
+msgid "Score:"
+msgstr "得分："
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/shuffleAnswer/shuffleAnswer.py:166
+msgid "Scrambled"
+msgstr "打乱"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:316
+msgid "Select the interface language"
+msgstr "请选择界面语言"
+
+#: modules/org/openteacher/logic/itemModifiers/foreignKnown/foreignKnown.py:66
+msgid "Show me the answers instead"
+msgstr "显示答案而不是问题"
+
+#: modules/org/openteacher/interfaces/qt/inputTyping/inputTyping.py:132
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:50
+msgid "Skip"
+msgstr "跳过"
+
+#: modules/org/openteacher/logic/lessonTypes/smart/smart.py:164
+msgid "Smart"
+msgstr "智能"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/repeatAnswer/repeatAnswer.py:76
+msgid "Start!"
+msgstr "开始！"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1068
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:87
+msgid "Study"
+msgstr "学习"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:317
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:318
+#: modules/org/openteacher/interfaces/qt/settingsWidget/language/language.py:31
+msgid "System default"
+msgstr "系统默认"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:52
+msgid "Tekleo file (.tklo)"
+msgstr "Tekleo 文件（.tklo）"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:54
+msgid "Tekleo files"
+msgstr "Tekleo 文件"
+
+#: modules/org/openteacher/interfaces/qt/loaderGui/loaderGui.py:83
+msgid "The resulting list cannot be displayed."
+msgstr "无法显示生成的列表。"
+
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:250
+msgid "The selected file is not compatible with the current lesson."
+msgstr "所选文件与当前课程不兼容。"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:202
+msgid "Think"
+msgstr "思考"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:48
+msgid "Think about the answer, and press the 'View answer' button when you're done."
+msgstr "想一想答案，准备好后点击“查看答案”。"
+
+#: modules/org/openteacher/interfaces/qt/progressViewer/progressViewer.py:68
+msgid "Thinking"
+msgstr "思考中"
+
+#: modules/org/openteacher/logic/loaders/otwd/otwd.py:94
+msgid "This file was created with OpenTeacher. It may have compatibility issues with Tekleo and any changes will be saved in .tklo format."
+msgstr "此文件由 OpenTeacher 创建，可能与 Tekleo 存在兼容性问题，所有更改将以 .tklo 格式保存。"
+
+#: modules/org/openteacher/logic/savers/otwd/otwd.py:100
+msgid "This lesson came from a legacy .otwd file and will be saved as .tklo (the original .otwd file will not be overwritten)."
+msgstr "此课程来自旧版 .otwd 文件，将以 .tklo 格式保存（原始 .otwd 文件不会被覆盖）。"
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:104
+msgid "This will close the lesson. Any unsaved items or results will be lost. Are you sure?"
+msgstr "这将关闭课程。未保存的项目或结果将丢失。确定吗？"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1002
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:95
+msgid "This will end your study session. Any unsaved items or results will be lost. Do you want to close this tab?"
+msgstr "这将结束您的学习会话。未保存的项目或结果将丢失。要关闭此标签页吗？"
+
+#: modules/org/openteacher/interfaces/qt/enterers/words/words.py:622
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:208
+#: modules/org/openteacher/logic/testTypes/words/words.py:110
+msgid "Title:"
+msgstr "标题："
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:551
+msgid "Toolbar"
+msgstr "工具栏"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:86
+msgid "Topography maps"
+msgstr "地形图"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:216
+msgid "Total thinking time: %s minutes"
+msgstr "总共思考时间: %s 分钟"
+
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:207
+msgid "Total thinking time: %s second"
+msgid_plural "Total thinking time: %s seconds"
+msgstr[0] "总思考时间：%s 秒"
+
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:100
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:101
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:102
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:103
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:104
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:105
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:106
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:107
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:108
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:109
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:110
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:111
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:112
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:113
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:114
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:115
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:116
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:117
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:118
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:119
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:120
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:121
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:122
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:123
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:124
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:125
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:126
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:127
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:128
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:129
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:130
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:131
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:132
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:133
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:134
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:135
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:136
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:137
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:138
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:139
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:140
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:141
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:142
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:143
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:144
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:145
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:146
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:147
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:148
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:149
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:150
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:151
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:152
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:153
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:154
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:155
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:156
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:157
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:158
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:159
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:160
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:161
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:162
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:163
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:164
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:165
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:166
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:167
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:168
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:169
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:170
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:171
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:172
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:173
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:174
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:175
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:176
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:177
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:178
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:179
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:180
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:181
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:182
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:183
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:184
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:185
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:186
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:187
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:188
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:189
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:190
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:191
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:192
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:97
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:98
+#: modules/org/openteacher/data/openteacherAuthors/openteacherAuthors.py:99
+msgid "Translator (%s)"
+msgstr "翻译者(%s)"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:179
+msgid "Translators"
+msgstr "翻译人员"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/typing/typing.py:74
+msgid "Type"
+msgstr "输入"
+
+#: modules/org/openteacher/interfaces/qt/lessons/words/words.py:92
+msgid "Unnamed"
+msgstr "未命名"
+
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:103
+msgid "Unsaved data"
+msgstr "没有保存的数据"
+
+#: modules/org/openteacher/interfaces/qt/print/words/words.py:215
+#: modules/org/openteacher/profileRunners/uiController/uiController.py:345
+msgid "Untitled list"
+msgstr "无标题列表"
+
+#: modules/org/openteacher/interfaces/qt/dialogs/about/about.py:48
+msgid "Version %s"
+msgstr "版本 %s"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/inMind/inMind.py:49
+msgid "View answer"
+msgstr "查看答案"
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1001
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:94
+msgid "Warning"
+msgstr "警告"
+
+#: modules/org/openteacher/logic/testTypes/words/words.py:82
+msgid "Answer with most errors:"
+msgstr "错误次数最多的答案："
+
+#: modules/org/openteacher/interfaces/qt/gui/gui.py:1008
+#: modules/org/openteacher/interfaces/qt/lessonDialogs/lessonDialogs.py:84
+#: modules/org/openteacher/interfaces/qt/testViewer/testViewer.py:198
+msgid "yes"
+msgstr "是"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:131
+msgid "Already tried"
+msgstr "已经尝试过"
+
+#: modules/org/openteacher/interfaces/qt/teachTypes/hangman/hangman.py:136
+msgid "You lose, the answer was: "
+msgstr "你输了,正确答案是: "
+
+#: modules/org/openteacher/interfaces/qt/teachers/words/words.py:553
+msgid "You need to add items to your test first"
+msgstr "你需要先添加选项到你的测试"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:98
+msgid "Start"
+msgstr "开始"
+
+#: modules/org/openteacher/interfaces/qt/testsViewer/testsViewer.py:99
+msgid "End"
+msgstr "结束"
+
+#: modules/org/openteacher/interfaces/qt/gui/ui.py:552
+msgid "Documentation in other languages"
+msgstr "其他语言的文档"
+
+#: modules/org/openteacher/interfaces/qt/documentation/documentation.py:153
+msgid "Couldn't open the documentation."
+msgstr "无法打开文档。"

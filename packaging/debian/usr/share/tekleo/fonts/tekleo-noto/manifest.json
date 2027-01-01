@@ -1,0 +1,615 @@
+{
+  "schema": 1,
+  "fonts": [
+    {
+      "file": "NotoSansTelugu-Regular.ttf",
+      "family": "Noto Sans Telugu",
+      "style": "Regular",
+      "languages": [
+        "te"
+      ],
+      "script": "Telu",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D telu -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/telugu",
+      "sha256": "cb3165071121b1e80c55a041d0c1f79b3bbc68e4b0eab37b0d881958dfc3ed7a",
+      "bytes": 194732
+    },
+    {
+      "file": "NotoSansTelugu-Bold.ttf",
+      "family": "Noto Sans Telugu",
+      "style": "Bold",
+      "languages": [
+        "te"
+      ],
+      "script": "Telu",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D telu -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/telugu",
+      "sha256": "34e3a81c02ea8474f00b1046cbb183461648fd253a56475140d6b025db828b5b",
+      "bytes": 202444
+    },
+    {
+      "file": "NotoSansMyanmar-Regular.ttf",
+      "family": "Noto Sans Myanmar",
+      "style": "Regular",
+      "languages": [
+        "my"
+      ],
+      "script": "Mymr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mymr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/myanmar",
+      "sha256": "3fe9a4babc12081adc979e0313433e6ec85bb3ad069681c23ee8d8ea8b91332b",
+      "bytes": 196608
+    },
+    {
+      "file": "NotoSansMyanmar-Bold.ttf",
+      "family": "Noto Sans Myanmar",
+      "style": "Bold",
+      "languages": [
+        "my"
+      ],
+      "script": "Mymr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mymr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/myanmar",
+      "sha256": "e37e2ef189431020b1eaf4fb8d43252666dc24265d628145fff119613afea174",
+      "bytes": 210224
+    },
+    {
+      "file": "NotoSansKhmer-Regular.ttf",
+      "family": "Noto Sans Khmer",
+      "style": "Regular",
+      "languages": [
+        "km"
+      ],
+      "script": "Khmr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D khmr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/khmer",
+      "sha256": "bc9a5e2afcee249849e409aabe6e22330c479b878ea3e59bf5e7c84482d7ee53",
+      "bytes": 113376
+    },
+    {
+      "file": "NotoSansKhmer-Bold.ttf",
+      "family": "Noto Sans Khmer",
+      "style": "Bold",
+      "languages": [
+        "km"
+      ],
+      "script": "Khmr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D khmr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/khmer",
+      "sha256": "cc74e7ac685da9a84e18b773ec8d80d06765aa1754bb14acc390c3620023c4dc",
+      "bytes": 112372
+    },
+    {
+      "file": "NotoSansDevanagari-Regular.ttf",
+      "family": "Noto Sans Devanagari",
+      "style": "Regular",
+      "languages": [
+        "hi",
+        "mr",
+        "ne",
+        "mai"
+      ],
+      "script": "Deva",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D deva -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/devanagari",
+      "sha256": "79a470365ccb210fa3c7d8d8ff2e005ef9d983cfd067f735a0caf7e15070ca9f",
+      "bytes": 229336
+    },
+    {
+      "file": "NotoSansDevanagari-Bold.ttf",
+      "family": "Noto Sans Devanagari",
+      "style": "Bold",
+      "languages": [
+        "hi",
+        "mr",
+        "ne",
+        "mai"
+      ],
+      "script": "Deva",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D deva -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/devanagari",
+      "sha256": "77ad688cfe1dc55185bf4edb4db3c614202c65dd23a1463ad0e23fc52bcc9a5c",
+      "bytes": 237660
+    },
+    {
+      "file": "NotoSansBengali-Regular.ttf",
+      "family": "Noto Sans Bengali",
+      "style": "Regular",
+      "languages": [
+        "bn",
+        "as"
+      ],
+      "script": "Beng",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D beng -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/bengali",
+      "sha256": "9bb35b3547829ecc42041b6017e87fd4c5f1da1edcd00f59171777050f346018",
+      "bytes": 201964
+    },
+    {
+      "file": "NotoSansBengali-Bold.ttf",
+      "family": "Noto Sans Bengali",
+      "style": "Bold",
+      "languages": [
+        "bn",
+        "as"
+      ],
+      "script": "Beng",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D beng -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/bengali",
+      "sha256": "22c9ff99baca4d31c531ce450a1369beed889467e1ad964f4b8a6f810aa46955",
+      "bytes": 210996
+    },
+    {
+      "file": "NotoSansGurmukhi-Regular.ttf",
+      "family": "Noto Sans Gurmukhi",
+      "style": "Regular",
+      "languages": [
+        "pa"
+      ],
+      "script": "Guru",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D guru -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/gurmukhi",
+      "sha256": "1db960ff6f506a98f5b3ece78f54618388c6187e7edf8ceee5ab63389c0db3ab",
+      "bytes": 52852
+    },
+    {
+      "file": "NotoSansGurmukhi-Bold.ttf",
+      "family": "Noto Sans Gurmukhi",
+      "style": "Bold",
+      "languages": [
+        "pa"
+      ],
+      "script": "Guru",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D guru -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/gurmukhi",
+      "sha256": "ded9c1f56a7ed0b835cfef5dd642f26cfc0f41a16fbc08008d376ddcc91d606e",
+      "bytes": 52856
+    },
+    {
+      "file": "NotoSansGujarati-Regular.ttf",
+      "family": "Noto Sans Gujarati",
+      "style": "Regular",
+      "languages": [
+        "gu"
+      ],
+      "script": "Gujr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D gujr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/gujarati",
+      "sha256": "4468a3a24516831874fb4a867b760a22257944584e478d32a97e3c4d4bfc6400",
+      "bytes": 205124
+    },
+    {
+      "file": "NotoSansGujarati-Bold.ttf",
+      "family": "Noto Sans Gujarati",
+      "style": "Bold",
+      "languages": [
+        "gu"
+      ],
+      "script": "Gujr",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D gujr -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/gujarati",
+      "sha256": "db2b642c28b021da8cb0f3463bf41376549c850aa718ca863ec3ff5d5df0f2f7",
+      "bytes": 202944
+    },
+    {
+      "file": "NotoSansTamil-Regular.ttf",
+      "family": "Noto Sans Tamil",
+      "style": "Regular",
+      "languages": [
+        "ta"
+      ],
+      "script": "Taml",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D taml -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/tamil",
+      "sha256": "a7bb7f92f165479af2f0556c4fd669b74c5959f464f603e18389b532f4d07a71",
+      "bytes": 72608
+    },
+    {
+      "file": "NotoSansTamil-Bold.ttf",
+      "family": "Noto Sans Tamil",
+      "style": "Bold",
+      "languages": [
+        "ta"
+      ],
+      "script": "Taml",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D taml -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/tamil",
+      "sha256": "7ef7071ba2fad67dcae397dc7f5bfd4dbce69d86cdc453c2cc4abe640df0b442",
+      "bytes": 75740
+    },
+    {
+      "file": "NotoSansKannada-Regular.ttf",
+      "family": "Noto Sans Kannada",
+      "style": "Regular",
+      "languages": [
+        "kn"
+      ],
+      "script": "Knda",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D knda -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/kannada",
+      "sha256": "892b841b0b87ca3c2702bdc78d3031c8220f53e8f5f496ec5e37ccf0ca03ddf7",
+      "bytes": 152168
+    },
+    {
+      "file": "NotoSansKannada-Bold.ttf",
+      "family": "Noto Sans Kannada",
+      "style": "Bold",
+      "languages": [
+        "kn"
+      ],
+      "script": "Knda",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D knda -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/kannada",
+      "sha256": "fcb9918669a24e33b1464b33eeac24e9a0f54a50393dfdaeb1e596cfcf2dac47",
+      "bytes": 156336
+    },
+    {
+      "file": "NotoSansMalayalam-Regular.ttf",
+      "family": "Noto Sans Malayalam",
+      "style": "Regular",
+      "languages": [
+        "ml"
+      ],
+      "script": "Mlym",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mlym -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/malayalam",
+      "sha256": "5433f4a642b4325aa169a55c4c6b8d1c4a45c4e08bcd9cbe72888229709a8f2d",
+      "bytes": 110568
+    },
+    {
+      "file": "NotoSansMalayalam-Bold.ttf",
+      "family": "Noto Sans Malayalam",
+      "style": "Bold",
+      "languages": [
+        "ml"
+      ],
+      "script": "Mlym",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D mlym -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/malayalam",
+      "sha256": "abe54dff7c6539899f1208672ae4235207b3e6b8d49594e9ff02d972d5975a81",
+      "bytes": 115944
+    },
+    {
+      "file": "NotoSansOriya-Regular.ttf",
+      "family": "Noto Sans Oriya",
+      "style": "Regular",
+      "languages": [
+        "or"
+      ],
+      "script": "Orya",
+      "version": "Version 2.000",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/oriya",
+      "sha256": "20751837a8cac9d0e610ffdf91c43d3391e2b267ca2cad07f6e3866798436369",
+      "bytes": 95800
+    },
+    {
+      "file": "NotoSansOriya-Bold.ttf",
+      "family": "Noto Sans Oriya",
+      "style": "Bold",
+      "languages": [
+        "or"
+      ],
+      "script": "Orya",
+      "version": "Version 2.000",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/oriya",
+      "sha256": "d563e031a325aa1d5fa7975a7fed3f34409b3ef10036f75d275653e7e4bad5c2",
+      "bytes": 92964
+    },
+    {
+      "file": "NotoSans-Regular.ttf",
+      "family": "Noto Sans",
+      "style": "Regular",
+      "languages": [
+        "vi",
+        "uz",
+        "az",
+        "kk",
+        "fil",
+        "jv",
+        "su",
+        "ceb",
+        "ilo",
+        "mg",
+        "xh",
+        "zu",
+        "mi",
+        "tpi",
+        "bi",
+        "sm",
+        "fj",
+        "to",
+        "pis",
+        "tk",
+        "ky",
+        "mn"
+      ],
+      "script": "Latn",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/latin-greek-cyrillic",
+      "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+      "bytes": 512672
+    },
+    {
+      "file": "NotoSans-Bold.ttf",
+      "family": "Noto Sans",
+      "style": "Bold",
+      "languages": [
+        "vi",
+        "uz",
+        "az",
+        "kk",
+        "fil",
+        "jv",
+        "su",
+        "ceb",
+        "ilo",
+        "mg",
+        "xh",
+        "zu",
+        "mi",
+        "tpi",
+        "bi",
+        "sm",
+        "fj",
+        "to",
+        "pis",
+        "tk",
+        "ky",
+        "mn"
+      ],
+      "script": "Latn",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/latin-greek-cyrillic",
+      "sha256": "e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5",
+      "bytes": 515752
+    },
+    {
+      "file": "NotoLoopedThai-Regular.ttf",
+      "family": "Noto Looped Thai",
+      "style": "Regular",
+      "languages": [
+        "th"
+      ],
+      "script": "Thai",
+      "version": "Version 1.00; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D thai -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2020 Google LLC. All rights reserved",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/thai",
+      "sha256": "a13ebdee881ce1dcc84067c266345c86d2ace50cb599d2df02a1aa835552c1aa",
+      "bytes": 65536
+    },
+    {
+      "file": "NotoLoopedThai-Bold.ttf",
+      "family": "Noto Looped Thai",
+      "style": "Bold",
+      "languages": [
+        "th"
+      ],
+      "script": "Thai",
+      "version": "Version 1.00; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D thai -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2020 Google LLC. All rights reserved",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/thai",
+      "sha256": "63112a2b7bb342442993c71c0e8d52e3dacd9606eabfa344a436c9578cb74f35",
+      "bytes": 70556
+    },
+    {
+      "file": "NotoSansCJK-Regular.ttc",
+      "family": "Noto Sans CJK KR",
+      "style": "Regular",
+      "languages": [
+        "ko"
+      ],
+      "script": "Kore",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+      "license": "OFL-1.1",
+      "license_file": "OFL-CJK.txt",
+      "source": "Unmodified Debian Noto CJK collection; https://github.com/notofonts/noto-cjk",
+      "sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+      "bytes": 19484784,
+      "language_families": {
+        "ja": "Noto Sans CJK JP",
+        "zh_cn": "Noto Sans CJK SC",
+        "zh_tw": "Noto Sans CJK TC"
+      }
+    },
+    {
+      "file": "NotoSansCJK-Bold.ttc",
+      "family": "Noto Sans CJK KR",
+      "style": "Bold",
+      "languages": [
+        "ko"
+      ],
+      "script": "Kore",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+      "license": "OFL-1.1",
+      "license_file": "OFL-CJK.txt",
+      "source": "Unmodified Debian Noto CJK collection; https://github.com/notofonts/noto-cjk",
+      "sha256": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+      "bytes": 20050760,
+      "language_families": {
+        "ja": "Noto Sans CJK JP",
+        "zh_cn": "Noto Sans CJK SC",
+        "zh_tw": "Noto Sans CJK TC"
+      }
+    },
+    {
+      "file": "NotoSansArabic-Regular.ttf",
+      "family": "Noto Sans Arabic",
+      "style": "Regular",
+      "languages": [
+        "fa",
+        "ps",
+        "sd",
+        "ckb"
+      ],
+      "script": "Arab",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015-2020 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/arabic",
+      "sha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "bytes": 244072
+    },
+    {
+      "file": "NotoSansArabic-Bold.ttf",
+      "family": "Noto Sans Arabic",
+      "style": "Bold",
+      "languages": [
+        "fa",
+        "ps",
+        "sd",
+        "ckb"
+      ],
+      "script": "Arab",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015-2020 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Noto distribution; original project: https://github.com/notofonts/arabic",
+      "sha256": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "bytes": 252940
+    },
+    {
+      "file": "NotoSansArmenian-Regular.ttf",
+      "family": "Noto Sans Armenian",
+      "style": "Regular",
+      "languages": [
+        "hy"
+      ],
+      "script": "Armn",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D armn -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015-2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Debian Noto distribution; https://github.com/notofonts/noto-fonts",
+      "sha256": "9636c32c121f4fc1fc6963dfad60ea32c41889507118a46f83a818eacf40348e",
+      "bytes": 30892
+    },
+    {
+      "file": "NotoSansArmenian-Bold.ttf",
+      "family": "Noto Sans Armenian",
+      "style": "Bold",
+      "languages": [
+        "hy"
+      ],
+      "script": "Armn",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D armn -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2015-2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Debian Noto distribution; https://github.com/notofonts/noto-fonts",
+      "sha256": "a0f398d0205f0b96d6637ac66d92e6e42b230f8ed3853a050d0aa5792eb9b7f7",
+      "bytes": 30924
+    },
+    {
+      "file": "NotoSansGeorgian-Regular.ttf",
+      "family": "Noto Sans Georgian",
+      "style": "Regular",
+      "languages": [
+        "ka"
+      ],
+      "script": "Geor",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D geor -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Debian Noto distribution; https://github.com/notofonts/noto-fonts",
+      "sha256": "ba75f2154fef9beac8439f94c631dc37ef9c708d32f9254bb019afdfa9aa3138",
+      "bytes": 53072
+    },
+    {
+      "file": "NotoSansGeorgian-Bold.ttf",
+      "family": "Noto Sans Georgian",
+      "style": "Bold",
+      "languages": [
+        "ka"
+      ],
+      "script": "Geor",
+      "version": "Version 2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D geor -f none -a qsq -X \"\"",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "license": "OFL-1.1",
+      "license_file": "OFL.txt",
+      "source": "Local Debian Noto distribution; https://github.com/notofonts/noto-fonts",
+      "sha256": "2cee22513f5c94b5577fe1a91df94836dc9825ac78e5b3a9f3c49d1f038a5f11",
+      "bytes": 54956
+    }
+  ]
+}
